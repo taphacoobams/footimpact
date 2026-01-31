@@ -1,0 +1,17 @@
+id,name,code,flag,group_id
+1,Qatar,QAT,qa.png,1
+2,Ecuador,ECU,ec.png,1
+3,Senegal,SEN,sn.png,1
+4,Netherlands,NED,nl.png,1
+5,England,ENG,gb-eng.png,2
+6,Iran,IRN,ir.png,2
+7,USA,USA,us.png,2
+8,Wales,WAL,gb-wls.png,2
+9,Argentina,ARG,ar.png,3
+10,Saudi Arabia,KSA,sa.png,3
+11,Mexico,MEX,mx.png,3
+12,Poland,POL,pl.png,3
+13,France,FRA,fr.png,4
+14,Australia,AUS,au.png,4
+15,Denmark,DEN,dk.png,4
+16,Tunisia,TUN,tn.png,4

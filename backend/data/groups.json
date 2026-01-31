@@ -1,0 +1,565 @@
+{
+  "competition": "Coupe d'Afrique des Nations 2025",
+  "host_country": "Maroc",
+  "period": "21 décembre 2025 – 18 janvier 2026",
+  "champion": "Sénégal",
+  "runner_up": "Maroc",
+  "third_place": "Nigeria",
+  "fourth_place": "Égypte",
+  "groups": [
+    {
+      "id": 1,
+      "name": "A",
+      "teams": [
+        {
+          "id": 1,
+          "name": "Maroc",
+          "code": "MAR",
+          "flag": "/flags/mar.png"
+        },
+        {
+          "id": 2,
+          "name": "Mali",
+          "code": "MLI",
+          "flag": "/flags/mli.png"
+        },
+        {
+          "id": 3,
+          "name": "Comores",
+          "code": "COM",
+          "flag": "/flags/com.png"
+        },
+        {
+          "id": 4,
+          "name": "Zambie",
+          "code": "ZAM",
+          "flag": "/flags/zam.png"
+        }
+      ],
+      "standings": [
+        {
+          "team_id": 1,
+          "position": 1,
+          "played": 3,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0,
+          "goals_for": 6,
+          "goals_against": 1,
+          "points": 7,
+          "goal_difference": 5,
+          "qualified": true
+        },
+        {
+          "team_id": 2,
+          "position": 2,
+          "played": 3,
+          "won": 0,
+          "drawn": 3,
+          "lost": 0,
+          "goals_for": 2,
+          "goals_against": 2,
+          "points": 3,
+          "goal_difference": 0,
+          "qualified": true
+        },
+        {
+          "team_id": 3,
+          "position": 3,
+          "played": 3,
+          "won": 0,
+          "drawn": 2,
+          "lost": 1,
+          "goals_for": 0,
+          "goals_against": 2,
+          "points": 2,
+          "goal_difference": -2,
+          "qualified": false
+        },
+        {
+          "team_id": 4,
+          "position": 4,
+          "played": 3,
+          "won": 0,
+          "drawn": 2,
+          "lost": 1,
+          "goals_for": 1,
+          "goals_against": 4,
+          "points": 2,
+          "goal_difference": -3,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "B",
+      "teams": [
+        {
+          "id": 5,
+          "name": "Égypte",
+          "code": "EGY",
+          "flag": "/flags/egy.png"
+        },
+        {
+          "id": 6,
+          "name": "Afrique du Sud",
+          "code": "RSA",
+          "flag": "/flags/rsa.png"
+        },
+        {
+          "id": 7,
+          "name": "Angola",
+          "code": "ANG",
+          "flag": "/flags/ang.png"
+        },
+        {
+          "id": 8,
+          "name": "Zimbabwe",
+          "code": "ZIM",
+          "flag": "/flags/zim.png"
+        }
+      ],
+      "standings": [
+        {
+          "team_id": 5,
+          "position": 1,
+          "played": 3,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0,
+          "goals_for": 3,
+          "goals_against": 1,
+          "points": 7,
+          "goal_difference": 2,
+          "qualified": true
+        },
+        {
+          "team_id": 6,
+          "position": 2,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goals_for": 5,
+          "goals_against": 4,
+          "points": 6,
+          "goal_difference": 1,
+          "qualified": true
+        },
+        {
+          "team_id": 7,
+          "position": 3,
+          "played": 3,
+          "won": 0,
+          "drawn": 2,
+          "lost": 1,
+          "goals_for": 2,
+          "goals_against": 3,
+          "points": 2,
+          "goal_difference": -1,
+          "qualified": false
+        },
+        {
+          "team_id": 8,
+          "position": 4,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goals_for": 4,
+          "goals_against": 6,
+          "points": 1,
+          "goal_difference": -2,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "C",
+      "teams": [
+        {
+          "id": 9,
+          "name": "Nigeria",
+          "code": "NGA",
+          "flag": "/flags/nga.png"
+        },
+        {
+          "id": 10,
+          "name": "Tunisie",
+          "code": "TUN",
+          "flag": "/flags/tun.png"
+        },
+        {
+          "id": 11,
+          "name": "Tanzanie",
+          "code": "TAN",
+          "flag": "/flags/tan.png"
+        },
+        {
+          "id": 12,
+          "name": "Ouganda",
+          "code": "UGA",
+          "flag": "/flags/uga.png"
+        }
+      ],
+      "standings": [
+        {
+          "team_id": 9,
+          "position": 1,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goals_for": 8,
+          "goals_against": 4,
+          "points": 9,
+          "goal_difference": 4,
+          "qualified": true
+        },
+        {
+          "team_id": 10,
+          "position": 2,
+          "played": 3,
+          "won": 1,
+          "drawn": 1,
+          "lost": 1,
+          "goals_for": 6,
+          "goals_against": 5,
+          "points": 4,
+          "goal_difference": 1,
+          "qualified": true
+        },
+        {
+          "team_id": 11,
+          "position": 3,
+          "played": 3,
+          "won": 0,
+          "drawn": 2,
+          "lost": 1,
+          "goals_for": 3,
+          "goals_against": 4,
+          "points": 2,
+          "goal_difference": -1,
+          "qualified": true
+        },
+        {
+          "team_id": 12,
+          "position": 4,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goals_for": 3,
+          "goals_against": 7,
+          "points": 1,
+          "goal_difference": -4,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "D",
+      "teams": [
+        {
+          "id": 13,
+          "name": "Sénégal",
+          "code": "SEN",
+          "flag": "/flags/sen.png"
+        },
+        {
+          "id": 14,
+          "name": "RD Congo",
+          "code": "COD",
+          "flag": "/flags/cod.png"
+        },
+        {
+          "id": 15,
+          "name": "Bénin",
+          "code": "BEN",
+          "flag": "/flags/ben.png"
+        },
+        {
+          "id": 16,
+          "name": "Botswana",
+          "code": "BOT",
+          "flag": "/flags/bot.png"
+        }
+      ],
+      "standings": [
+        {
+          "team_id": 13,
+          "position": 1,
+          "played": 3,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0,
+          "goals_for": 7,
+          "goals_against": 1,
+          "points": 7,
+          "goal_difference": 6,
+          "qualified": true
+        },
+        {
+          "team_id": 14,
+          "position": 2,
+          "played": 3,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0,
+          "goals_for": 5,
+          "goals_against": 1,
+          "points": 7,
+          "goal_difference": 4,
+          "qualified": true
+        },
+        {
+          "team_id": 15,
+          "position": 3,
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "goals_for": 1,
+          "goals_against": 4,
+          "points": 3,
+          "goal_difference": -3,
+          "qualified": true
+        },
+        {
+          "team_id": 16,
+          "position": 4,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goals_for": 0,
+          "goals_against": 7,
+          "points": 0,
+          "goal_difference": -7,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "E",
+      "teams": [
+        {
+          "id": 17,
+          "name": "Algérie",
+          "code": "ALG",
+          "flag": "/flags/alg.png"
+        },
+        {
+          "id": 18,
+          "name": "Burkina Faso",
+          "code": "BFA",
+          "flag": "/flags/bfa.png"
+        },
+        {
+          "id": 19,
+          "name": "Soudan",
+          "code": "SDN",
+          "flag": "/flags/sdn.png"
+        },
+        {
+          "id": 20,
+          "name": "Guinée équatoriale",
+          "code": "GEQ",
+          "flag": "/flags/geq.png"
+        }
+      ],
+      "standings": [
+        {
+          "team_id": 17,
+          "position": 1,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goals_for": 7,
+          "goals_against": 1,
+          "points": 9,
+          "goal_difference": 6,
+          "qualified": true
+        },
+        {
+          "team_id": 18,
+          "position": 2,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goals_for": 4,
+          "goals_against": 2,
+          "points": 6,
+          "goal_difference": 2,
+          "qualified": true
+        },
+        {
+          "team_id": 19,
+          "position": 3,
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "goals_for": 1,
+          "goals_against": 5,
+          "points": 3,
+          "goal_difference": -4,
+          "qualified": true
+        },
+        {
+          "team_id": 20,
+          "position": 4,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goals_for": 2,
+          "goals_against": 6,
+          "points": 0,
+          "goal_difference": -4,
+          "qualified": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "F",
+      "teams": [
+        {
+          "id": 21,
+          "name": "Côte d'Ivoire",
+          "code": "CIV",
+          "flag": "/flags/civ.png"
+        },
+        {
+          "id": 22,
+          "name": "Cameroun",
+          "code": "CMR",
+          "flag": "/flags/cmr.png"
+        },
+        {
+          "id": 23,
+          "name": "Mozambique",
+          "code": "MOZ",
+          "flag": "/flags/moz.png"
+        },
+        {
+          "id": 24,
+          "name": "Gabon",
+          "code": "GAB",
+          "flag": "/flags/gab.png"
+        }
+      ],
+      "standings": [
+        {
+          "team_id": 21,
+          "position": 1,
+          "played": 3,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0,
+          "goals_for": 5,
+          "goals_against": 3,
+          "points": 7,
+          "goal_difference": 2,
+          "qualified": true
+        },
+        {
+          "team_id": 22,
+          "position": 2,
+          "played": 3,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0,
+          "goals_for": 4,
+          "goals_against": 2,
+          "points": 7,
+          "goal_difference": 2,
+          "qualified": true
+        },
+        {
+          "team_id": 23,
+          "position": 3,
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "goals_for": 4,
+          "goals_against": 5,
+          "points": 3,
+          "goal_difference": -1,
+          "qualified": true
+        },
+        {
+          "team_id": 24,
+          "position": 4,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goals_for": 4,
+          "goals_against": 7,
+          "points": 0,
+          "goal_difference": -3,
+          "qualified": false
+        }
+      ]
+    }
+  ],
+  "best_third": [
+    {
+      "group": "F",
+      "team_id": 23,
+      "points": 3,
+      "goal_difference": -1,
+      "goals_for": 4,
+      "qualified": true
+    },
+    {
+      "group": "D",
+      "team_id": 15,
+      "points": 3,
+      "goal_difference": -3,
+      "goals_for": 1,
+      "qualified": true
+    },
+    {
+      "group": "E",
+      "team_id": 19,
+      "points": 3,
+      "goal_difference": -4,
+      "goals_for": 1,
+      "qualified": true
+    },
+    {
+      "group": "C",
+      "team_id": 11,
+      "points": 2,
+      "goal_difference": -1,
+      "goals_for": 3,
+      "qualified": true
+    },
+    {
+      "group": "B",
+      "team_id": 7,
+      "points": 2,
+      "goal_difference": -1,
+      "goals_for": 2,
+      "qualified": false
+    },
+    {
+      "group": "A",
+      "team_id": 3,
+      "points": 2,
+      "goal_difference": -2,
+      "goals_for": 0,
+      "qualified": false
+    }
+  ]
+}

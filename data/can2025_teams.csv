@@ -1,0 +1,25 @@
+id,name,code,flag,group_id
+1,Maroc,MAR,ma.png,1
+2,Mali,MLI,ml.png,1
+3,Comores,COM,km.png,1
+4,Zambie,ZAM,zm.png,1
+5,Égypte,EGY,eg.png,2
+6,Afrique du Sud,RSA,za.png,2
+7,Angola,ANG,ao.png,2
+8,Zimbabwe,ZIM,zw.png,2
+9,Nigeria,NGA,ng.png,3
+10,Tunisie,TUN,tn.png,3
+11,Tanzanie,TAN,tz.png,3
+12,Ouganda,UGA,ug.png,3
+13,Sénégal,SEN,sn.png,4
+14,RD Congo,RDC,cd.png,4
+15,Bénin,BEN,bj.png,4
+16,Botswana,BOT,bw.png,4
+17,Algérie,ALG,dz.png,5
+18,Burkina Faso,BFA,bf.png,5
+19,Soudan,SUD,sd.png,5
+20,Guinée équatoriale,GEQ,gq.png,5
+21,Côte d'Ivoire,CIV,ci.png,6
+22,Cameroun,CMR,cm.png,6
+23,Mozambique,MOZ,mz.png,6
+24,Gabon,GAB,ga.png,6

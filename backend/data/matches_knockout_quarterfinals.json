@@ -1,0 +1,408 @@
+{
+  "matches": [
+    {
+      "id": 45,
+      "home_team_id": 2,
+      "away_team_id": 13,
+      "home_score": 0,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "quarter_final",
+      "date": "2026-01-09T17:00:00Z",
+      "stadium": "Stade Ibn-Batouta",
+      "city": "Tanger",
+      "referee": "Abongile Tom",
+      "goals": [
+        {
+          "id": 110,
+          "match_id": 45,
+          "team_id": 13,
+          "player_name": "Ndiaye",
+          "minute": 27,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 183,
+          "match_id": 45,
+          "team_id": 2,
+          "player_name": "Bissouma",
+          "minute": 23,
+          "card_type": "yellow"
+        },
+        {
+          "id": 184,
+          "match_id": 45,
+          "team_id": 2,
+          "player_name": "Bissouma",
+          "minute": "45+3",
+          "card_type": "yellow",
+          "second_yellow": true
+        },
+        {
+          "id": 185,
+          "match_id": 45,
+          "team_id": 2,
+          "player_name": "Traoré",
+          "minute": 90,
+          "card_type": "yellow"
+        },
+        {
+          "id": 186,
+          "match_id": 45,
+          "team_id": 13,
+          "player_name": "Gueye",
+          "minute": 29,
+          "card_type": "yellow"
+        },
+        {
+          "id": 187,
+          "match_id": 45,
+          "team_id": 13,
+          "player_name": "Diarra",
+          "minute": 56,
+          "card_type": "yellow"
+        },
+        {
+          "id": 188,
+          "match_id": 45,
+          "team_id": 13,
+          "player_name": "Diallo",
+          "minute": 61,
+          "card_type": "yellow"
+        },
+        {
+          "id": 189,
+          "match_id": 45,
+          "team_id": 13,
+          "player_name": "Mbaye",
+          "minute": 83,
+          "card_type": "yellow"
+        },
+        {
+          "id": 190,
+          "match_id": 45,
+          "team_id": 13,
+          "player_name": "Koulibaly",
+          "minute": "90+3",
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "shots": {
+          "home": 8,
+          "away": 14
+        },
+        "shots_on_target": {
+          "home": 2,
+          "away": 6
+        },
+        "corners": {
+          "home": 4,
+          "away": 7
+        },
+        "fouls": {
+          "home": 14,
+          "away": 9
+        },
+        "attendance": 32285
+      }
+    },
+    {
+      "id": 46,
+      "home_team_id": 22,
+      "away_team_id": 1,
+      "home_score": 0,
+      "away_score": 2,
+      "status": "completed",
+      "stage": "quarter_final",
+      "date": "2026-01-09T20:00:00Z",
+      "stadium": "Stade Prince Moulay Abdellah",
+      "city": "Rabat",
+      "referee": "Dahane Beida",
+      "goals": [
+        {
+          "id": 111,
+          "match_id": 46,
+          "team_id": 1,
+          "player_name": "Brahim",
+          "minute": 26,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "El Kaabi"
+        },
+        {
+          "id": 112,
+          "match_id": 46,
+          "team_id": 1,
+          "player_name": "Saibari",
+          "minute": 74,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Aguerd"
+        }
+      ],
+      "cards": [],
+      "stats": {
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "shots": {
+          "home": 9,
+          "away": 14
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 6
+        },
+        "corners": {
+          "home": 4,
+          "away": 7
+        },
+        "fouls": {
+          "home": 12,
+          "away": 9
+        },
+        "attendance": 64178
+      }
+    },
+    {
+      "id": 47,
+      "home_team_id": 17,
+      "away_team_id": 9,
+      "home_score": 0,
+      "away_score": 2,
+      "status": "completed",
+      "stage": "quarter_final",
+      "date": "2026-01-10T17:00:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Issa Sy",
+      "goals": [
+        {
+          "id": 113,
+          "match_id": 47,
+          "team_id": 9,
+          "player_name": "Osimhen",
+          "minute": 47,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Bruno"
+        },
+        {
+          "id": 114,
+          "match_id": 47,
+          "team_id": 9,
+          "player_name": "Akor",
+          "minute": 57,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Osimhen"
+        }
+      ],
+      "cards": [
+        {
+          "id": 191,
+          "match_id": 47,
+          "team_id": 17,
+          "player_name": "Zerrouki",
+          "minute": 15,
+          "card_type": "yellow"
+        },
+        {
+          "id": 192,
+          "match_id": 47,
+          "team_id": 17,
+          "player_name": "Amoura",
+          "minute": 28,
+          "card_type": "yellow"
+        },
+        {
+          "id": 193,
+          "match_id": 47,
+          "team_id": 17,
+          "player_name": "Aït-Nouri",
+          "minute": 62,
+          "card_type": "yellow"
+        },
+        {
+          "id": 194,
+          "match_id": 47,
+          "team_id": 17,
+          "player_name": "Hadj Moussa",
+          "minute": 68,
+          "card_type": "yellow"
+        },
+        {
+          "id": 195,
+          "match_id": 47,
+          "team_id": 17,
+          "player_name": "Boudaoui",
+          "minute": 75,
+          "card_type": "yellow"
+        },
+        {
+          "id": 196,
+          "match_id": 47,
+          "team_id": 9,
+          "player_name": "Ndidi",
+          "minute": 67,
+          "card_type": "yellow"
+        },
+        {
+          "id": 197,
+          "match_id": 47,
+          "team_id": 9,
+          "player_name": "Nwabali",
+          "minute": 85,
+          "card_type": "yellow"
+        },
+        {
+          "id": 198,
+          "match_id": 47,
+          "team_id": 9,
+          "player_name": "Simon",
+          "minute": "90+9",
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 10,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 5
+        },
+        "corners": {
+          "home": 5,
+          "away": 6
+        },
+        "fouls": {
+          "home": 14,
+          "away": 10
+        },
+        "attendance": 32452
+      }
+    },
+    {
+      "id": 48,
+      "home_team_id": 5,
+      "away_team_id": 21,
+      "home_score": 3,
+      "away_score": 2,
+      "status": "completed",
+      "stage": "quarter_final",
+      "date": "2026-01-10T20:00:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Mustapha Ghorbal",
+      "goals": [
+        {
+          "id": 115,
+          "match_id": 48,
+          "team_id": 5,
+          "player_name": "Marmoush",
+          "minute": 4,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 116,
+          "match_id": 48,
+          "team_id": 5,
+          "player_name": "Rabia",
+          "minute": 32,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 117,
+          "match_id": 48,
+          "team_id": 5,
+          "player_name": "Salah",
+          "minute": 52,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 118,
+          "match_id": 48,
+          "team_id": 21,
+          "player_name": "Fatouh",
+          "minute": 40,
+          "is_penalty": false,
+          "is_own_goal": true,
+          "assist_player_name": null
+        },
+        {
+          "id": 119,
+          "match_id": 48,
+          "team_id": 21,
+          "player_name": "Doué",
+          "minute": 73,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 199,
+          "match_id": 48,
+          "team_id": 5,
+          "player_name": "Hossam",
+          "minute": 69,
+          "card_type": "yellow"
+        },
+        {
+          "id": 200,
+          "match_id": 48,
+          "team_id": 5,
+          "player_name": "El Shenawy",
+          "minute": "90+4",
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "shots": {
+          "home": 13,
+          "away": 11
+        },
+        "shots_on_target": {
+          "home": 6,
+          "away": 4
+        },
+        "corners": {
+          "home": 7,
+          "away": 5
+        },
+        "fouls": {
+          "home": 10,
+          "away": 12
+        },
+        "attendance": 31213
+      }
+    }
+  ]
+}

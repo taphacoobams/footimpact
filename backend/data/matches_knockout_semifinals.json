@@ -1,0 +1,176 @@
+{
+  "matches": [
+    {
+      "id": 49,
+      "home_team_id": 13,
+      "away_team_id": 5,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "semi_final",
+      "date": "2026-01-14T18:00:00Z",
+      "stadium": "Stade Ibn-Batouta",
+      "city": "Tanger",
+      "referee": "Pierre Ghislain Atcho",
+      "goals": [
+        {
+          "id": 120,
+          "match_id": 49,
+          "team_id": 13,
+          "player_name": "Mané",
+          "minute": 78,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 201,
+          "match_id": 49,
+          "team_id": 13,
+          "player_name": "Koulibaly",
+          "minute": 17,
+          "card_type": "yellow"
+        },
+        {
+          "id": 202,
+          "match_id": 49,
+          "team_id": 13,
+          "player_name": "Diarra",
+          "minute": 41,
+          "card_type": "yellow"
+        },
+        {
+          "id": 203,
+          "match_id": 49,
+          "team_id": 5,
+          "player_name": "Abdelmaguid",
+          "minute": 6,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "shots": {
+          "home": 13,
+          "away": 11
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 5
+        },
+        "fouls": {
+          "home": 10,
+          "away": 12
+        },
+        "attendance": 52079
+      }
+    },
+    {
+      "id": 50,
+      "home_team_id": 9,
+      "away_team_id": 1,
+      "home_score": 0,
+      "away_score": 0,
+      "home_penalties": 2,
+      "away_penalties": 4,
+      "status": "completed",
+      "stage": "semi_final",
+      "date": "2026-01-14T21:00:00Z",
+      "stadium": "Stade Prince Moulay Abdellah",
+      "city": "Rabat",
+      "referee": "Daniel Nii Ayi Laryea",
+      "goals": [],
+      "penalties": [
+        {
+          "id": 9,
+          "match_id": 50,
+          "team_id": 9,
+          "player_name": "Osimhen",
+          "scored": true
+        },
+        {
+          "id": 10,
+          "match_id": 50,
+          "team_id": 1,
+          "player_name": "Brahim",
+          "scored": true
+        },
+        {
+          "id": 11,
+          "match_id": 50,
+          "team_id": 9,
+          "player_name": "Lookman",
+          "scored": false
+        },
+        {
+          "id": 12,
+          "match_id": 50,
+          "team_id": 1,
+          "player_name": "Hakimi",
+          "scored": true
+        },
+        {
+          "id": 13,
+          "match_id": 50,
+          "team_id": 9,
+          "player_name": "Ndidi",
+          "scored": true
+        },
+        {
+          "id": 14,
+          "match_id": 50,
+          "team_id": 1,
+          "player_name": "Saibari",
+          "scored": true
+        },
+        {
+          "id": 15,
+          "match_id": 50,
+          "team_id": 9,
+          "player_name": "Akor",
+          "scored": false
+        },
+        {
+          "id": 16,
+          "match_id": 50,
+          "team_id": 1,
+          "player_name": "El Kaabi",
+          "scored": true
+        }
+      ],
+      "cards": [],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 11,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 5
+        },
+        "corners": {
+          "home": 5,
+          "away": 7
+        },
+        "fouls": {
+          "home": 12,
+          "away": 10
+        },
+        "attendance": 65458
+      }
+    }
+  ]
+}

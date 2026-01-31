@@ -1,0 +1,539 @@
+{
+  "matches": [
+    {
+      "id": 7,
+      "group_id": 4,
+      "home_team_id": 13,
+      "away_team_id": 16,
+      "home_score": 3,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-23T16:00:00Z",
+      "stadium": "Stade Ibn-Batouta",
+      "city": "Tanger",
+      "referee": "Abdelaziz Bouh",
+      "goals": [
+        {
+          "id": 44,
+          "match_id": 7,
+          "team_id": 13,
+          "player_name": "Jackson",
+          "minute": 40,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Jakobs"
+        },
+        {
+          "id": 45,
+          "match_id": 7,
+          "team_id": 13,
+          "player_name": "Jackson",
+          "minute": 58,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Sarr"
+        },
+        {
+          "id": 46,
+          "match_id": 7,
+          "team_id": 13,
+          "player_name": "Ndiaye",
+          "minute": 90,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Sabaly"
+        }
+      ],
+      "cards": [
+        {
+          "id": 73,
+          "match_id": 7,
+          "team_id": 13,
+          "player_name": "Diatta",
+          "minute": 44,
+          "card_type": "yellow"
+        },
+        {
+          "id": 74,
+          "match_id": 7,
+          "team_id": 16,
+          "player_name": "Mohutsiwa",
+          "minute": 35,
+          "card_type": "yellow"
+        },
+        {
+          "id": 75,
+          "match_id": 7,
+          "team_id": 16,
+          "player_name": "Kebatho",
+          "minute": 51,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "shots": {
+          "home": 17,
+          "away": 5
+        },
+        "shots_on_target": {
+          "home": 8,
+          "away": 1
+        },
+        "corners": {
+          "home": 9,
+          "away": 2
+        },
+        "fouls": {
+          "home": 8,
+          "away": 14
+        },
+        "attendance": 18591
+      }
+    },
+    {
+      "id": 8,
+      "group_id": 4,
+      "home_team_id": 14,
+      "away_team_id": 15,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-23T13:30:00Z",
+      "stadium": "Stade Al Medina",
+      "city": "Rabat",
+      "referee": "Abongile Tom",
+      "goals": [
+        {
+          "id": 47,
+          "match_id": 8,
+          "team_id": 14,
+          "player_name": "Bongonda",
+          "minute": 16,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Masuaku"
+        }
+      ],
+      "cards": [
+        {
+          "id": 76,
+          "match_id": 8,
+          "team_id": 14,
+          "player_name": "Moutoussamy",
+          "minute": 20,
+          "card_type": "yellow"
+        },
+        {
+          "id": 77,
+          "match_id": 8,
+          "team_id": 14,
+          "player_name": "E. Kayembe",
+          "minute": 36,
+          "card_type": "yellow"
+        },
+        {
+          "id": 78,
+          "match_id": 8,
+          "team_id": 14,
+          "player_name": "Bakambu",
+          "minute": 64,
+          "card_type": "yellow"
+        },
+        {
+          "id": 79,
+          "match_id": 8,
+          "team_id": 15,
+          "player_name": "Dossou",
+          "minute": 52,
+          "card_type": "yellow"
+        },
+        {
+          "id": 80,
+          "match_id": 8,
+          "team_id": 15,
+          "player_name": "Amoussou",
+          "minute": 72,
+          "card_type": "yellow"
+        },
+        {
+          "id": 81,
+          "match_id": 8,
+          "team_id": 15,
+          "player_name": "Moumini",
+          "minute": 77,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "shots": {
+          "home": 13,
+          "away": 9
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 3
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "fouls": {
+          "home": 10,
+          "away": 13
+        },
+        "attendance": 13073
+      }
+    },
+    {
+      "id": 19,
+      "group_id": 4,
+      "home_team_id": 13,
+      "away_team_id": 14,
+      "home_score": 1,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-27T16:00:00Z",
+      "stadium": "Stade Ibn-Batouta",
+      "city": "Tanger",
+      "referee": "Lahlou Benbraham",
+      "goals": [
+        {
+          "id": 48,
+          "match_id": 19,
+          "team_id": 13,
+          "player_name": "Mané",
+          "minute": 69,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 49,
+          "match_id": 19,
+          "team_id": 14,
+          "player_name": "Bakambu",
+          "minute": 61,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 82,
+          "match_id": 19,
+          "team_id": 13,
+          "player_name": "Gueye",
+          "minute": 28,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 53,
+          "away": 47
+        },
+        "shots": {
+          "home": 14,
+          "away": 11
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 7,
+          "away": 5
+        },
+        "fouls": {
+          "home": 10,
+          "away": 12
+        },
+        "attendance": 41672
+      }
+    },
+    {
+      "id": 20,
+      "group_id": 4,
+      "home_team_id": 15,
+      "away_team_id": 16,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-27T13:30:00Z",
+      "stadium": "Stade olympique de Rabat",
+      "city": "Rabat",
+      "referee": "Shamirah Nabadda",
+      "goals": [
+        {
+          "id": 50,
+          "match_id": 20,
+          "team_id": 15,
+          "player_name": "Roche",
+          "minute": 28,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mounié"
+        }
+      ],
+      "cards": [
+        {
+          "id": 83,
+          "match_id": 20,
+          "team_id": 15,
+          "player_name": "Ouorou",
+          "minute": 85,
+          "card_type": "yellow"
+        },
+        {
+          "id": 84,
+          "match_id": 20,
+          "team_id": 15,
+          "player_name": "Aloko",
+          "minute": "90+4",
+          "card_type": "yellow"
+        },
+        {
+          "id": 85,
+          "match_id": 20,
+          "team_id": 16,
+          "player_name": "Seakanyeng",
+          "minute": 13,
+          "card_type": "yellow"
+        },
+        {
+          "id": 86,
+          "match_id": 20,
+          "team_id": 16,
+          "player_name": "Ditsele",
+          "minute": 44,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "shots": {
+          "home": 12,
+          "away": 9
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "fouls": {
+          "home": 11,
+          "away": 13
+        },
+        "attendance": 7462
+      }
+    },
+    {
+      "id": 31,
+      "group_id": 4,
+      "home_team_id": 15,
+      "away_team_id": 13,
+      "home_score": 0,
+      "away_score": 3,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-30T20:00:00Z",
+      "stadium": "Stade Ibn-Batouta",
+      "city": "Tanger",
+      "referee": "Samuel Uwikunda",
+      "goals": [
+        {
+          "id": 51,
+          "match_id": 31,
+          "team_id": 13,
+          "player_name": "Seck",
+          "minute": 38,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Diatta"
+        },
+        {
+          "id": 52,
+          "match_id": 31,
+          "team_id": 13,
+          "player_name": "Diallo",
+          "minute": 62,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mané"
+        },
+        {
+          "id": 53,
+          "match_id": 31,
+          "team_id": 13,
+          "player_name": "Ndiaye",
+          "minute": "90+7",
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 87,
+          "match_id": 31,
+          "team_id": 15,
+          "player_name": "Dodo",
+          "minute": 20,
+          "card_type": "yellow"
+        },
+        {
+          "id": 88,
+          "match_id": 31,
+          "team_id": 15,
+          "player_name": "Tosin",
+          "minute": 24,
+          "card_type": "yellow"
+        },
+        {
+          "id": 89,
+          "match_id": 31,
+          "team_id": 15,
+          "player_name": "Mounié",
+          "minute": 82,
+          "card_type": "yellow"
+        },
+        {
+          "id": 90,
+          "match_id": 31,
+          "team_id": 15,
+          "player_name": "Moumini",
+          "minute": "90+4",
+          "card_type": "yellow"
+        },
+        {
+          "id": 91,
+          "match_id": 31,
+          "team_id": 13,
+          "player_name": "Camara",
+          "minute": 13,
+          "card_type": "yellow"
+        },
+        {
+          "id": 92,
+          "match_id": 31,
+          "team_id": 13,
+          "player_name": "Koulibaly",
+          "minute": 71,
+          "card_type": "red"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 40,
+          "away": 60
+        },
+        "shots": {
+          "home": 7,
+          "away": 16
+        },
+        "shots_on_target": {
+          "home": 2,
+          "away": 8
+        },
+        "corners": {
+          "home": 3,
+          "away": 9
+        },
+        "fouls": {
+          "home": 14,
+          "away": 8
+        },
+        "attendance": 26707
+      }
+    },
+    {
+      "id": 32,
+      "group_id": 4,
+      "home_team_id": 16,
+      "away_team_id": 14,
+      "home_score": 0,
+      "away_score": 3,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-30T20:00:00Z",
+      "stadium": "Stade Al Medina",
+      "city": "Rabat",
+      "referee": "Ahmed Imtehaz Heerallal",
+      "goals": [
+        {
+          "id": 54,
+          "match_id": 32,
+          "team_id": 14,
+          "player_name": "Mbuku",
+          "minute": 31,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Kakuta"
+        },
+        {
+          "id": 55,
+          "match_id": 32,
+          "team_id": 14,
+          "player_name": "Kakuta",
+          "minute": 41,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 56,
+          "match_id": 32,
+          "team_id": 14,
+          "player_name": "Kakuta",
+          "minute": 60,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Bongonda"
+        }
+      ],
+      "cards": [],
+      "stats": {
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "shots": {
+          "home": 6,
+          "away": 15
+        },
+        "shots_on_target": {
+          "home": 1,
+          "away": 7
+        },
+        "corners": {
+          "home": 2,
+          "away": 8
+        },
+        "fouls": {
+          "home": 9,
+          "away": 7
+        },
+        "attendance": 12569
+      }
+    }
+  ]
+}

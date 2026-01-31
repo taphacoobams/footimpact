@@ -1,0 +1,208 @@
+{
+  "matches": [
+    {
+      "id": 51,
+      "home_team_id": 5,
+      "away_team_id": 9,
+      "home_score": 0,
+      "away_score": 0,
+      "home_penalties": 2,
+      "away_penalties": 4,
+      "status": "completed",
+      "stage": "third_place",
+      "date": "2026-01-17T17:00:00Z",
+      "stadium": "Stade Mohammed-V",
+      "city": "Casablanca",
+      "referee": "Jalal Jayed",
+      "goals": [],
+      "penalties": [
+        {
+          "id": 17,
+          "match_id": 51,
+          "team_id": 5,
+          "player_name": "Salah",
+          "scored": true
+        },
+        {
+          "id": 18,
+          "match_id": 51,
+          "team_id": 9,
+          "player_name": "Osimhen",
+          "scored": true
+        },
+        {
+          "id": 19,
+          "match_id": 51,
+          "team_id": 5,
+          "player_name": "Marmoush",
+          "scored": false
+        },
+        {
+          "id": 20,
+          "match_id": 51,
+          "team_id": 9,
+          "player_name": "Lookman",
+          "scored": true
+        },
+        {
+          "id": 21,
+          "match_id": 51,
+          "team_id": 5,
+          "player_name": "Attia",
+          "scored": true
+        },
+        {
+          "id": 22,
+          "match_id": 51,
+          "team_id": 9,
+          "player_name": "Ndidi",
+          "scored": true
+        },
+        {
+          "id": 23,
+          "match_id": 51,
+          "team_id": 5,
+          "player_name": "Rabia",
+          "scored": false
+        },
+        {
+          "id": 24,
+          "match_id": 51,
+          "team_id": 9,
+          "player_name": "Akor",
+          "scored": true
+        }
+      ],
+      "cards": [],
+      "stats": {
+        "possession": {
+          "home": 51,
+          "away": 49
+        },
+        "shots": {
+          "home": 12,
+          "away": 12
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 6
+        },
+        "fouls": {
+          "home": 11,
+          "away": 11
+        },
+        "attendance": 38113
+      }
+    },
+    {
+      "id": 52,
+      "home_team_id": 13,
+      "away_team_id": 1,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "final",
+      "date": "2026-01-18T20:00:00Z",
+      "stadium": "Stade Prince Moulay Abdellah",
+      "city": "Rabat",
+      "referee": "Jean-Jacques Ndala",
+      "goals": [
+        {
+          "id": 121,
+          "match_id": 52,
+          "team_id": 13,
+          "player_name": "Pape Gueye",
+          "minute": 94,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Idrissa"
+        }
+      ],
+      "cards": [
+        {
+          "id": 204,
+          "match_id": 52,
+          "team_id": 13,
+          "player_name": "Camara",
+          "minute": 24,
+          "card_type": "yellow"
+        },
+        {
+          "id": 205,
+          "match_id": 52,
+          "team_id": 13,
+          "player_name": "Sarr",
+          "minute": "90+9",
+          "card_type": "yellow"
+        },
+        {
+          "id": 206,
+          "match_id": 52,
+          "team_id": 13,
+          "player_name": "Diouf",
+          "minute": "90+10",
+          "card_type": "yellow"
+        },
+        {
+          "id": 207,
+          "match_id": 52,
+          "team_id": 13,
+          "player_name": "Mendy",
+          "minute": "90+21",
+          "card_type": "yellow"
+        },
+        {
+          "id": 208,
+          "match_id": 52,
+          "team_id": 13,
+          "player_name": "Mamadou",
+          "minute": 113,
+          "card_type": "yellow"
+        },
+        {
+          "id": 209,
+          "match_id": 52,
+          "team_id": 1,
+          "player_name": "Salah-Eddine",
+          "minute": "90+21",
+          "card_type": "yellow"
+        },
+        {
+          "id": 210,
+          "match_id": 52,
+          "team_id": 1,
+          "player_name": "En-Nesyri",
+          "minute": 112,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 11,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 5
+        },
+        "corners": {
+          "home": 5,
+          "away": 7
+        },
+        "fouls": {
+          "home": 13,
+          "away": 10
+        },
+        "attendance": 66526
+      }
+    }
+  ]
+}

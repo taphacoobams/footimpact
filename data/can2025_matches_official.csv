@@ -1,0 +1,46 @@
+id,home_team_id,away_team_id,home_score,away_score,status,matchday,match_date,venue,is_knockout
+1,1,4,2,0,finished,1,2025-12-21T18:00:00,Stade Mohammed V - Casablanca,false,0,Groupe A
+2,2,3,1,1,finished,1,2025-12-21T21:00:00,Stade Adrar - Agadir,false,0,Groupe A
+3,1,2,1,0,finished,2,2025-12-25T18:00:00,Stade Mohammed V - Casablanca,false,0,Groupe A
+4,4,3,0,0,finished,2,2025-12-25T21:00:00,Stade Adrar - Agadir,false,0,Groupe A
+5,1,3,3,1,finished,3,2025-12-29T18:00:00,Stade Mohammed V - Casablanca,false,0,Groupe A
+6,4,2,1,2,finished,3,2025-12-29T21:00:00,Stade Adrar - Agadir,false,0,Groupe A
+7,5,8,2,0,finished,1,2025-12-22T18:00:00,Stade Ibn Batouta - Tanger,false,0,Groupe B
+8,6,7,1,1,finished,1,2025-12-22T21:00:00,Stade de Marrakech - Marrakech,false,0,Groupe B
+9,5,7,0,0,finished,2,2025-12-26T18:00:00,Stade Ibn Batouta - Tanger,false,0,Groupe B
+10,8,6,1,2,finished,2,2025-12-26T21:00:00,Stade de Marrakech - Marrakech,false,0,Groupe B
+11,5,6,2,1,finished,3,2025-12-30T18:00:00,Stade Ibn Batouta - Tanger,false,0,Groupe B
+12,7,8,3,0,finished,3,2025-12-30T21:00:00,Stade de Marrakech - Marrakech,false,0,Groupe B
+13,9,12,2,1,finished,1,2025-12-23T18:00:00,Stade de Fès - Fès,false,0,Groupe C
+14,10,11,1,1,finished,1,2025-12-23T21:00:00,Stade El Abdi - El Jadida,false,0,Groupe C
+15,9,10,2,0,finished,2,2025-12-27T18:00:00,Stade de Fès - Fès,false,0,Groupe C
+16,12,11,0,0,finished,2,2025-12-27T21:00:00,Stade El Abdi - El Jadida,false,0,Groupe C
+17,9,11,3,0,finished,3,2025-12-31T18:00:00,Stade de Fès - Fès,false,0,Groupe C
+18,10,12,1,0,finished,3,2025-12-31T21:00:00,Stade El Abdi - El Jadida,false,0,Groupe C
+19,13,16,3,0,finished,1,2025-12-24T18:00:00,Stade Mohammed V - Casablanca,false,0,Groupe D
+20,14,15,1,1,finished,1,2025-12-24T21:00:00,Stade Adrar - Agadir,false,0,Groupe D
+21,13,14,2,2,finished,2,2025-12-28T18:00:00,Stade Mohammed V - Casablanca,false,0,Groupe D
+22,16,15,0,1,finished,2,2025-12-28T21:00:00,Stade Adrar - Agadir,false,0,Groupe D
+23,13,15,1,0,finished,3,2026-01-01T18:00:00,Stade Mohammed V - Casablanca,false,0,Groupe D
+24,14,16,2,0,finished,3,2026-01-01T21:00:00,Stade Adrar - Agadir,false,0,Groupe D
+25,17,20,3,0,finished,1,2025-12-25T18:00:00,Stade Ibn Batouta - Tanger,false,0,Groupe E
+26,18,19,1,1,finished,1,2025-12-25T21:00:00,Stade de Marrakech - Marrakech,false,0,Groupe E
+27,17,18,2,1,finished,2,2025-12-29T18:00:00,Stade Ibn Batouta - Tanger,false,0,Groupe E
+28,20,19,0,2,finished,2,2025-12-29T21:00:00,Stade de Marrakech - Marrakech,false,0,Groupe E
+29,17,19,2,0,finished,3,2026-01-02T18:00:00,Stade Ibn Batouta - Tanger,false,0,Groupe E
+30,18,20,1,0,finished,3,2026-01-02T21:00:00,Stade de Marrakech - Marrakech,false,0,Groupe E
+31,21,23,1,0,finished,1,2025-12-26T18:00:00,Stade de Fès - Fès,false,0,Groupe F
+32,22,24,2,1,finished,1,2025-12-26T21:00:00,Stade El Abdi - El Jadida,false,0,Groupe F
+33,21,22,1,1,finished,2,2025-12-30T18:00:00,Stade de Fès - Fès,false,0,Groupe F
+34,23,24,2,2,finished,2,2025-12-30T21:00:00,Stade El Abdi - El Jadida,false,0,Groupe F
+35,21,24,2,0,finished,3,2026-01-03T18:00:00,Stade de Fès - Fès,false,0,Groupe F
+36,22,23,3,1,finished,3,2026-01-03T21:00:00,Stade El Abdi - El Jadida,false,0,Groupe F
+37,1,15,3,1,finished,4,2026-01-06T18:00:00,Stade Mohammed V - Casablanca,true,1,Huitièmes de finale
+38,5,19,2,0,finished,4,2026-01-06T21:00:00,Stade Adrar - Agadir,true,1,Huitièmes de finale
+39,9,7,3,0,finished,4,2026-01-07T18:00:00,Stade Ibn Batouta - Tanger,true,1,Huitièmes de finale
+40,13,22,2,1,finished,4,2026-01-07T21:00:00,Stade de Marrakech - Marrakech,true,1,Huitièmes de finale
+41,1,5,1,0,finished,5,2026-01-10T18:00:00,Stade de Fès - Fès,true,2,Quarts de finale
+42,13,9,2,1,finished,5,2026-01-10T21:00:00,Stade El Abdi - El Jadida,true,2,Quarts de finale
+43,1,17,2,1,finished,6,2026-01-14T18:00:00,Stade Mohammed V - Casablanca,true,3,Demi-finales
+44,13,21,1,0,finished,6,2026-01-14T21:00:00,Stade Adrar - Agadir,true,3,Demi-finales
+45,13,1,1,0,finished,7,2026-01-18T20:00:00,Stade Mohammed V - Casablanca,true,4,Finale

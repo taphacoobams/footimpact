@@ -1,0 +1,367 @@
+{
+  "competition": "Coupe d'Afrique des Nations 2025",
+  "host_country": "Maroc",
+  "period": "21 décembre 2025 – 18 janvier 2026",
+  "champion": "Sénégal",
+  "runner_up": "Maroc",
+  "third_place": "Nigeria",
+  "fourth_place": "Égypte",
+  "top_scorers": [
+    {
+      "rank": 1,
+      "player": "Brahim Díaz",
+      "team": "Maroc",
+      "team_id": 1,
+      "goals": 5
+    },
+    {
+      "rank": 2,
+      "player": "Mohamed Salah",
+      "team": "Égypte",
+      "team_id": 5,
+      "goals": 4
+    },
+    {
+      "rank": 2,
+      "player": "Victor Osimhen",
+      "team": "Nigeria",
+      "team_id": 9,
+      "goals": 4
+    },
+    {
+      "rank": 3,
+      "player": "Riyad Mahrez",
+      "team": "Algérie",
+      "team_id": 17,
+      "goals": 3
+    },
+    {
+      "rank": 3,
+      "player": "Amad Diallo",
+      "team": "Côte d'Ivoire",
+      "team_id": 21,
+      "goals": 3
+    },
+    {
+      "rank": 3,
+      "player": "Ayoub El Kaabi",
+      "team": "Maroc",
+      "team_id": 1,
+      "goals": 3
+    },
+    {
+      "rank": 3,
+      "player": "Lassine Sinayoko",
+      "team": "Mali",
+      "team_id": 2,
+      "goals": 3
+    },
+    {
+      "rank": 3,
+      "player": "Ademola Lookman",
+      "team": "Nigeria",
+      "team_id": 9,
+      "goals": 3
+    },
+    {
+      "rank": 3,
+      "player": "Pape Gueye",
+      "team": "Sénégal",
+      "team_id": 13,
+      "goals": 3
+    }
+  ],
+  "top_assists": [
+    {
+      "rank": 1,
+      "player": "Ademola Lookman",
+      "team": "Nigeria",
+      "team_id": 9,
+      "assists": 4
+    },
+    {
+      "rank": 2,
+      "player": "Sadio Mané",
+      "team": "Sénégal",
+      "team_id": 13,
+      "assists": 3
+    },
+    {
+      "rank": 3,
+      "player": "Anis Hadj Moussa",
+      "team": "Algérie",
+      "team_id": 17,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Dango Ouattara",
+      "team": "Burkina Faso",
+      "team_id": 18,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Christopher Operi",
+      "team": "Côte d'Ivoire",
+      "team_id": 21,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Akor Adams",
+      "team": "Nigeria",
+      "team_id": 9,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Alex Iwobi",
+      "team": "Nigeria",
+      "team_id": 9,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Samuel Chukwueze",
+      "team": "Nigeria",
+      "team_id": 9,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Lyle Foster",
+      "team": "Afrique du Sud",
+      "team_id": 6,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Hannibal Mejbri",
+      "team": "Tunisie",
+      "team_id": 10,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Azzedine Ounahi",
+      "team": "Maroc",
+      "team_id": 1,
+      "assists": 2
+    },
+    {
+      "rank": 3,
+      "player": "Novatus Miroshi",
+      "team": "Tanzanie",
+      "team_id": 11,
+      "assists": 2
+    }
+  ],
+  "own_goals": [
+    {
+      "player": "Ghislain Konan",
+      "team": "Côte d'Ivoire",
+      "team_id": 21,
+      "match": "contre le Cameroun",
+      "goals": 1
+    },
+    {
+      "player": "Ahmed Fatouh",
+      "team": "Égypte",
+      "team_id": 5,
+      "match": "contre la Côte d'Ivoire",
+      "goals": 1
+    },
+    {
+      "player": "Saúl Coco",
+      "team": "Guinée équatoriale",
+      "team_id": 20,
+      "match": "contre le Soudan",
+      "goals": 1
+    },
+    {
+      "player": "Nené",
+      "team": "Mozambique",
+      "team_id": 23,
+      "match": "contre le Cameroun",
+      "goals": 1
+    },
+    {
+      "player": "Aubrey Modiba",
+      "team": "Afrique du Sud",
+      "team_id": 6,
+      "match": "contre le Zimbabwe",
+      "goals": 1
+    }
+  ],
+  "discipline": {
+    "red_cards": [
+      {
+        "player": "Basilio Ndong",
+        "team": "Guinée équatoriale",
+        "team_id": 20,
+        "match": "1re journée contre Burkina Faso",
+        "date": "2025-12-24",
+        "direct": true
+      },
+      {
+        "player": "Adil Alhassan",
+        "team": "Soudan",
+        "team_id": 19,
+        "match": "1re journée contre Algérie",
+        "date": "2025-12-24",
+        "direct": false
+      },
+      {
+        "player": "Mohamed Hany",
+        "team": "Égypte",
+        "team_id": 5,
+        "match": "2e journée contre Afrique du Sud",
+        "date": "2025-12-26",
+        "direct": false
+      },
+      {
+        "player": "Amadou Haidara",
+        "team": "Mali",
+        "team_id": 2,
+        "match": "3e journée contre Comores",
+        "date": "2025-12-29",
+        "direct": true
+      },
+      {
+        "player": "Kalidou Koulibaly",
+        "team": "Sénégal",
+        "team_id": 13,
+        "match": "3e journée contre Bénin",
+        "date": "2025-12-30",
+        "direct": true
+      },
+      {
+        "player": "Woyo Coulibaly",
+        "team": "Mali",
+        "team_id": 2,
+        "match": "Huitièmes contre Tunisie",
+        "date": "2026-01-03",
+        "direct": true
+      },
+      {
+        "player": "Yves Bissouma",
+        "team": "Mali",
+        "team_id": 2,
+        "match": "Quarts contre Sénégal",
+        "date": "2026-01-09",
+        "direct": false
+      }
+    ],
+    "most_yellow_cards_team": [
+      {
+        "team": "Mali",
+        "team_id": 2,
+        "cards": 19
+      },
+      {
+        "team": "Tanzanie",
+        "team_id": 11,
+        "cards": 14
+      },
+      {
+        "team": "Tunisie",
+        "team_id": 10,
+        "cards": 13
+      },
+      {
+        "team": "Sénégal",
+        "team_id": 13,
+        "cards": 12
+      },
+      {
+        "team": "Algérie",
+        "team_id": 17,
+        "cards": 12
+      }
+    ],
+    "most_yellow_cards_player": [
+      {
+        "player": "Yves Bissouma",
+        "team": "Mali",
+        "team_id": 2,
+        "cards": 3
+      },
+      {
+        "player": "Anis Hadj Moussa",
+        "team": "Algérie",
+        "team_id": 17,
+        "cards": 3
+      },
+      {
+        "player": "Adil Alhassan",
+        "team": "Soudan",
+        "team_id": 19,
+        "cards": 3
+      }
+    ]
+  },
+  "tournament_stats": {
+    "total_matches": 52,
+    "total_goals": 116,
+    "goals_per_match": 2.23,
+    "total_penalties": 12,
+    "penalties_scored": 10,
+    "penalties_missed": 2,
+    "total_own_goals": 5,
+    "total_yellow_cards": 278,
+    "total_red_cards": 7,
+    "total_attendance": 1256982,
+    "average_attendance": 24173
+  },
+  "team_stats": [
+    {
+      "team": "Sénégal",
+      "team_id": 13,
+      "matches_played": 7,
+      "wins": 5,
+      "draws": 2,
+      "losses": 0,
+      "goals_for": 12,
+      "goals_against": 2,
+      "clean_sheets": 4,
+      "points": 17
+    },
+    {
+      "team": "Maroc",
+      "team_id": 1,
+      "matches_played": 7,
+      "wins": 4,
+      "draws": 3,
+      "losses": 0,
+      "goals_for": 10,
+      "goals_against": 2,
+      "clean_sheets": 3,
+      "points": 15
+    },
+    {
+      "team": "Nigeria",
+      "team_id": 9,
+      "matches_played": 7,
+      "wins": 5,
+      "draws": 1,
+      "losses": 1,
+      "goals_for": 17,
+      "goals_against": 6,
+      "clean_sheets": 2,
+      "points": 16
+    },
+    {
+      "team": "Égypte",
+      "team_id": 5,
+      "matches_played": 7,
+      "wins": 4,
+      "draws": 2,
+      "losses": 1,
+      "goals_for": 10,
+      "goals_against": 4,
+      "clean_sheets": 3,
+      "points": 14
+    }
+  ]
+}

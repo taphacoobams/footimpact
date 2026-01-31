@@ -1,0 +1,575 @@
+{
+  "matches": [
+    {
+      "id": 9,
+      "group_id": 5,
+      "home_team_id": 17,
+      "away_team_id": 19,
+      "home_score": 3,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-24T16:00:00Z",
+      "stadium": "Stade Moulay Hassan",
+      "city": "Rabat",
+      "referee": "Pierre Atcho",
+      "goals": [
+        {
+          "id": 57,
+          "match_id": 9,
+          "team_id": 17,
+          "player_name": "Mahrez",
+          "minute": 2,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Boudaoui"
+        },
+        {
+          "id": 58,
+          "match_id": 9,
+          "team_id": 17,
+          "player_name": "Mahrez",
+          "minute": 61,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Amoura"
+        },
+        {
+          "id": 59,
+          "match_id": 9,
+          "team_id": 17,
+          "player_name": "Maza",
+          "minute": 85,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Bounedjah"
+        }
+      ],
+      "cards": [
+        {
+          "id": 93,
+          "match_id": 9,
+          "team_id": 19,
+          "player_name": "Alhassan",
+          "minute": 14,
+          "card_type": "yellow"
+        },
+        {
+          "id": 94,
+          "match_id": 9,
+          "team_id": 19,
+          "player_name": "Alhassan",
+          "minute": 39,
+          "card_type": "yellow",
+          "second_yellow": true
+        },
+        {
+          "id": 95,
+          "match_id": 9,
+          "team_id": 19,
+          "player_name": "Saeed Ahmed",
+          "minute": 52,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "shots": {
+          "home": 18,
+          "away": 4
+        },
+        "shots_on_target": {
+          "home": 9,
+          "away": 1
+        },
+        "corners": {
+          "home": 10,
+          "away": 2
+        },
+        "fouls": {
+          "home": 7,
+          "away": 15
+        },
+        "attendance": 16115
+      }
+    },
+    {
+      "id": 10,
+      "group_id": 5,
+      "home_team_id": 18,
+      "away_team_id": 20,
+      "home_score": 2,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-24T13:30:00Z",
+      "stadium": "Stade Mohammed-V",
+      "city": "Casablanca",
+      "referee": "Mohamed Maarouf",
+      "goals": [
+        {
+          "id": 60,
+          "match_id": 10,
+          "team_id": 18,
+          "player_name": "Minoungou",
+          "minute": "90+5",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Ouattara"
+        },
+        {
+          "id": 61,
+          "match_id": 10,
+          "team_id": 18,
+          "player_name": "Tapsoba",
+          "minute": "90+8",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 62,
+          "match_id": 10,
+          "team_id": 20,
+          "player_name": "Anieboh",
+          "minute": 85,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Akapo"
+        }
+      ],
+      "cards": [
+        {
+          "id": 96,
+          "match_id": 10,
+          "team_id": 18,
+          "player_name": "Ouédraogo",
+          "minute": 32,
+          "card_type": "yellow"
+        },
+        {
+          "id": 97,
+          "match_id": 10,
+          "team_id": 20,
+          "player_name": "Ndong",
+          "minute": 50,
+          "card_type": "red"
+        },
+        {
+          "id": 98,
+          "match_id": 10,
+          "team_id": 20,
+          "player_name": "Salvador",
+          "minute": 67,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "shots": {
+          "home": 15,
+          "away": 8
+        },
+        "shots_on_target": {
+          "home": 6,
+          "away": 3
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "fouls": {
+          "home": 9,
+          "away": 14
+        },
+        "attendance": 10267
+      }
+    },
+    {
+      "id": 21,
+      "group_id": 5,
+      "home_team_id": 17,
+      "away_team_id": 18,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-28T18:30:00Z",
+      "stadium": "Stade Moulay Hassan",
+      "city": "Rabat",
+      "referee": "Daniel Nii Laryea",
+      "goals": [
+        {
+          "id": 63,
+          "match_id": 21,
+          "team_id": 17,
+          "player_name": "Mahrez",
+          "minute": 23,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 99,
+          "match_id": 21,
+          "team_id": 17,
+          "player_name": "Bennacer",
+          "minute": 27,
+          "card_type": "yellow"
+        },
+        {
+          "id": 100,
+          "match_id": 21,
+          "team_id": 17,
+          "player_name": "Amoura",
+          "minute": 73,
+          "card_type": "yellow"
+        },
+        {
+          "id": 101,
+          "match_id": 21,
+          "team_id": 18,
+          "player_name": "Sangaré",
+          "minute": 10,
+          "card_type": "yellow"
+        },
+        {
+          "id": 102,
+          "match_id": 21,
+          "team_id": 18,
+          "player_name": "P. Kaboré",
+          "minute": 16,
+          "card_type": "yellow"
+        },
+        {
+          "id": 103,
+          "match_id": 21,
+          "team_id": 18,
+          "player_name": "Tapsoba",
+          "minute": 89,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "shots": {
+          "home": 13,
+          "away": 10
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 3
+        },
+        "corners": {
+          "home": 7,
+          "away": 4
+        },
+        "fouls": {
+          "home": 10,
+          "away": 13
+        },
+        "attendance": 18522
+      }
+    },
+    {
+      "id": 22,
+      "group_id": 5,
+      "home_team_id": 20,
+      "away_team_id": 19,
+      "home_score": 0,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-28T16:00:00Z",
+      "stadium": "Stade Mohammed-V",
+      "city": "Casablanca",
+      "referee": "Messie Nkounkou",
+      "goals": [
+        {
+          "id": 64,
+          "match_id": 22,
+          "team_id": 19,
+          "player_name": "Coco",
+          "minute": 74,
+          "is_penalty": false,
+          "is_own_goal": true,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 104,
+          "match_id": 22,
+          "team_id": 20,
+          "player_name": "Machín",
+          "minute": "45+3",
+          "card_type": "yellow"
+        },
+        {
+          "id": 105,
+          "match_id": 22,
+          "team_id": 20,
+          "player_name": "Akapo",
+          "minute": 87,
+          "card_type": "yellow"
+        },
+        {
+          "id": 106,
+          "match_id": 22,
+          "team_id": 19,
+          "player_name": "Khidir",
+          "minute": 16,
+          "card_type": "yellow"
+        },
+        {
+          "id": 107,
+          "match_id": 22,
+          "team_id": 19,
+          "player_name": "Barglan",
+          "minute": 41,
+          "card_type": "yellow"
+        },
+        {
+          "id": 108,
+          "match_id": 22,
+          "team_id": 19,
+          "player_name": "Elneel",
+          "minute": 72,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 10,
+          "away": 12
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 4
+        },
+        "corners": {
+          "home": 4,
+          "away": 6
+        },
+        "fouls": {
+          "home": 13,
+          "away": 11
+        },
+        "attendance": 8671
+      }
+    },
+    {
+      "id": 33,
+      "group_id": 5,
+      "home_team_id": 20,
+      "away_team_id": 17,
+      "home_score": 1,
+      "away_score": 3,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-31T17:00:00Z",
+      "stadium": "Stade Moulay Hassan",
+      "city": "Rabat",
+      "referee": "Pacifique Ndabihawenimana",
+      "goals": [
+        {
+          "id": 65,
+          "match_id": 33,
+          "team_id": 20,
+          "player_name": "Emilio Nsue",
+          "minute": 50,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Balboa"
+        },
+        {
+          "id": 66,
+          "match_id": 33,
+          "team_id": 17,
+          "player_name": "Belaïd",
+          "minute": 19,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Hadj Moussa"
+        },
+        {
+          "id": 67,
+          "match_id": 33,
+          "team_id": 17,
+          "player_name": "Chaïbi",
+          "minute": 25,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Maza"
+        },
+        {
+          "id": 68,
+          "match_id": 33,
+          "team_id": 17,
+          "player_name": "Maza",
+          "minute": 32,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Hadj Moussa"
+        }
+      ],
+      "cards": [
+        {
+          "id": 109,
+          "match_id": 33,
+          "team_id": 20,
+          "player_name": "Salvador",
+          "minute": 54,
+          "card_type": "yellow"
+        },
+        {
+          "id": 110,
+          "match_id": 33,
+          "team_id": 20,
+          "player_name": "Ganet",
+          "minute": 83,
+          "card_type": "yellow"
+        },
+        {
+          "id": 111,
+          "match_id": 33,
+          "team_id": 20,
+          "player_name": "Akogo",
+          "minute": 83,
+          "card_type": "yellow"
+        },
+        {
+          "id": 112,
+          "match_id": 33,
+          "team_id": 20,
+          "player_name": "Anieboh",
+          "minute": 89,
+          "card_type": "yellow"
+        },
+        {
+          "id": 113,
+          "match_id": 33,
+          "team_id": 17,
+          "player_name": "Hadj Moussa",
+          "minute": 87,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 40,
+          "away": 60
+        },
+        "shots": {
+          "home": 8,
+          "away": 16
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 7
+        },
+        "corners": {
+          "home": 3,
+          "away": 8
+        },
+        "fouls": {
+          "home": 14,
+          "away": 9
+        },
+        "attendance": 15187
+      }
+    },
+    {
+      "id": 34,
+      "group_id": 5,
+      "home_team_id": 19,
+      "away_team_id": 18,
+      "home_score": 0,
+      "away_score": 2,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-31T17:00:00Z",
+      "stadium": "Stade Mohammed-V",
+      "city": "Casablanca",
+      "referee": "Amin Mohamed Omar",
+      "goals": [
+        {
+          "id": 69,
+          "match_id": 34,
+          "team_id": 18,
+          "player_name": "L. Traoré",
+          "minute": 16,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Aziz Ki"
+        },
+        {
+          "id": 70,
+          "match_id": 34,
+          "team_id": 18,
+          "player_name": "Kouassi",
+          "minute": 85,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Ouattara"
+        }
+      ],
+      "cards": [
+        {
+          "id": 114,
+          "match_id": 34,
+          "team_id": 18,
+          "player_name": "Badolo",
+          "minute": 35,
+          "card_type": "yellow"
+        },
+        {
+          "id": 115,
+          "match_id": 34,
+          "team_id": 18,
+          "player_name": "Minoungou",
+          "minute": 88,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "shots": {
+          "home": 9,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 4,
+          "away": 6
+        },
+        "fouls": {
+          "home": 11,
+          "away": 10
+        },
+        "attendance": 10084
+      }
+    }
+  ]
+}

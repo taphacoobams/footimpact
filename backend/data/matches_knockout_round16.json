@@ -1,0 +1,988 @@
+{
+  "matches": [
+    {
+      "id": 37,
+      "home_team_id": 13,
+      "away_team_id": 19,
+      "home_score": 3,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-03T17:00:00Z",
+      "stadium": "Stade Ibn-Batouta",
+      "city": "Tanger",
+      "referee": "Dahane Beida",
+      "goals": [
+        {
+          "id": 88,
+          "match_id": 37,
+          "team_id": 13,
+          "player_name": "Gueye",
+          "minute": 29,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mané"
+        },
+        {
+          "id": 89,
+          "match_id": 37,
+          "team_id": 13,
+          "player_name": "Gueye",
+          "minute": "45+3",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Jackson"
+        },
+        {
+          "id": 90,
+          "match_id": 37,
+          "team_id": 13,
+          "player_name": "Mbaye",
+          "minute": 77,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mané"
+        },
+        {
+          "id": 91,
+          "match_id": 37,
+          "team_id": 19,
+          "player_name": "Abdallah",
+          "minute": 6,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Khidir"
+        }
+      ],
+      "cards": [
+        {
+          "id": 135,
+          "match_id": 37,
+          "team_id": 13,
+          "player_name": "Jakobs",
+          "minute": 13,
+          "card_type": "yellow"
+        },
+        {
+          "id": 136,
+          "match_id": 37,
+          "team_id": 13,
+          "player_name": "Jackson",
+          "minute": 50,
+          "card_type": "yellow"
+        },
+        {
+          "id": 137,
+          "match_id": 37,
+          "team_id": 19,
+          "player_name": "Barglan",
+          "minute": 70,
+          "card_type": "yellow"
+        },
+        {
+          "id": 138,
+          "match_id": 37,
+          "team_id": 19,
+          "player_name": "Alhassan",
+          "minute": 85,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 60,
+          "away": 40
+        },
+        "shots": {
+          "home": 15,
+          "away": 7
+        },
+        "shots_on_target": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        },
+        "fouls": {
+          "home": 9,
+          "away": 14
+        },
+        "attendance": 30045
+      }
+    },
+    {
+      "id": 38,
+      "home_team_id": 2,
+      "away_team_id": 10,
+      "home_score": 1,
+      "away_score": 1,
+      "home_penalties": 3,
+      "away_penalties": 2,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-03T20:00:00Z",
+      "stadium": "Stade Mohammed-V",
+      "city": "Casablanca",
+      "referee": "Abongile Tom",
+      "goals": [
+        {
+          "id": 92,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Sinayoko",
+          "minute": "90+6",
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 93,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Chaouat",
+          "minute": 88,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Saad"
+        }
+      ],
+      "penalties": [
+        {
+          "id": 1,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Sinayoko",
+          "scored": true
+        },
+        {
+          "id": 2,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Chaouat",
+          "scored": true
+        },
+        {
+          "id": 3,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Dieng",
+          "scored": true
+        },
+        {
+          "id": 4,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Mejbri",
+          "scored": false
+        },
+        {
+          "id": 5,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Camara",
+          "scored": false
+        },
+        {
+          "id": 6,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Abdi",
+          "scored": true
+        },
+        {
+          "id": 7,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Doumbia",
+          "scored": true
+        },
+        {
+          "id": 8,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Talbi",
+          "scored": false
+        }
+      ],
+      "cards": [
+        {
+          "id": 139,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Doumbia",
+          "minute": 4,
+          "card_type": "yellow"
+        },
+        {
+          "id": 140,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Bissouma",
+          "minute": 17,
+          "card_type": "yellow"
+        },
+        {
+          "id": 141,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Coulibaly",
+          "minute": 26,
+          "card_type": "red"
+        },
+        {
+          "id": 142,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Dorgeles",
+          "minute": 103,
+          "card_type": "yellow"
+        },
+        {
+          "id": 143,
+          "match_id": 38,
+          "team_id": 2,
+          "player_name": "Sissoko",
+          "minute": 118,
+          "card_type": "yellow"
+        },
+        {
+          "id": 144,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Bronn",
+          "minute": 7,
+          "card_type": "yellow"
+        },
+        {
+          "id": 145,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Belhadj",
+          "minute": 23,
+          "card_type": "yellow"
+        },
+        {
+          "id": 146,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Mejbri",
+          "minute": 60,
+          "card_type": "yellow"
+        },
+        {
+          "id": 147,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Chaouat",
+          "minute": 85,
+          "card_type": "yellow"
+        },
+        {
+          "id": 148,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Ben Romdhane",
+          "minute": "90+2",
+          "card_type": "yellow"
+        },
+        {
+          "id": 149,
+          "match_id": 38,
+          "team_id": 10,
+          "player_name": "Meriah",
+          "minute": 109,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "shots": {
+          "home": 9,
+          "away": 16
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 7
+        },
+        "corners": {
+          "home": 4,
+          "away": 9
+        },
+        "fouls": {
+          "home": 16,
+          "away": 11
+        },
+        "attendance": 41982
+      }
+    },
+    {
+      "id": 39,
+      "home_team_id": 1,
+      "away_team_id": 11,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-04T17:00:00Z",
+      "stadium": "Stade Prince Moulay Abdellah",
+      "city": "Rabat",
+      "referee": "Boubou Traoré",
+      "goals": [
+        {
+          "id": 94,
+          "match_id": 39,
+          "team_id": 1,
+          "player_name": "Brahim",
+          "minute": 64,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Hakimi"
+        }
+      ],
+      "cards": [
+        {
+          "id": 150,
+          "match_id": 39,
+          "team_id": 1,
+          "player_name": "Saibari",
+          "minute": 69,
+          "card_type": "yellow"
+        },
+        {
+          "id": 151,
+          "match_id": 39,
+          "team_id": 11,
+          "player_name": "Hamad",
+          "minute": 13,
+          "card_type": "yellow"
+        },
+        {
+          "id": 152,
+          "match_id": 39,
+          "team_id": 11,
+          "player_name": "Salum",
+          "minute": "45+3",
+          "card_type": "yellow"
+        },
+        {
+          "id": 153,
+          "match_id": 39,
+          "team_id": 11,
+          "player_name": "Samatta",
+          "minute": 67,
+          "card_type": "yellow"
+        },
+        {
+          "id": 154,
+          "match_id": 39,
+          "team_id": 11,
+          "player_name": "Alphonce",
+          "minute": 78,
+          "card_type": "yellow"
+        },
+        {
+          "id": 155,
+          "match_id": 39,
+          "team_id": 11,
+          "player_name": "Job",
+          "minute": 90,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 62,
+          "away": 38
+        },
+        "shots": {
+          "home": 16,
+          "away": 7
+        },
+        "shots_on_target": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 9,
+          "away": 3
+        },
+        "fouls": {
+          "home": 8,
+          "away": 15
+        },
+        "attendance": 63894
+      }
+    },
+    {
+      "id": 40,
+      "home_team_id": 6,
+      "away_team_id": 22,
+      "home_score": 1,
+      "away_score": 2,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-04T20:00:00Z",
+      "stadium": "Stade Al Medina",
+      "city": "Rabat",
+      "referee": "Peter Waweru Kamaku",
+      "goals": [
+        {
+          "id": 95,
+          "match_id": 40,
+          "team_id": 6,
+          "player_name": "Makgopa",
+          "minute": 88,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Modiba"
+        },
+        {
+          "id": 96,
+          "match_id": 40,
+          "team_id": 22,
+          "player_name": "Tchamadeu",
+          "minute": 34,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Kotto Jr"
+        },
+        {
+          "id": 97,
+          "match_id": 40,
+          "team_id": 22,
+          "player_name": "Kofane",
+          "minute": 47,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Nagida"
+        }
+      ],
+      "cards": [
+        {
+          "id": 156,
+          "match_id": 40,
+          "team_id": 6,
+          "player_name": "Ngezana",
+          "minute": 32,
+          "card_type": "yellow"
+        },
+        {
+          "id": 157,
+          "match_id": 40,
+          "team_id": 6,
+          "player_name": "Sibisi",
+          "minute": 59,
+          "card_type": "yellow"
+        },
+        {
+          "id": 158,
+          "match_id": 40,
+          "team_id": 6,
+          "player_name": "Modiba",
+          "minute": 65,
+          "card_type": "yellow"
+        },
+        {
+          "id": 159,
+          "match_id": 40,
+          "team_id": 6,
+          "player_name": "Mokoena",
+          "minute": 72,
+          "card_type": "yellow"
+        },
+        {
+          "id": 160,
+          "match_id": 40,
+          "team_id": 6,
+          "player_name": "Foster",
+          "minute": 83,
+          "card_type": "yellow"
+        },
+        {
+          "id": 161,
+          "match_id": 40,
+          "team_id": 22,
+          "player_name": "Tolo",
+          "minute": 2,
+          "card_type": "yellow"
+        },
+        {
+          "id": 162,
+          "match_id": 40,
+          "team_id": 22,
+          "player_name": "Baleba",
+          "minute": 87,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 11,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 5
+        },
+        "corners": {
+          "home": 5,
+          "away": 6
+        },
+        "fouls": {
+          "home": 13,
+          "away": 10
+        },
+        "attendance": 14127
+      }
+    },
+    {
+      "id": 41,
+      "home_team_id": 5,
+      "away_team_id": 15,
+      "home_score": 3,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-05T17:00:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Pierre Ghislain Atcho",
+      "goals": [
+        {
+          "id": 98,
+          "match_id": 41,
+          "team_id": 5,
+          "player_name": "Attia",
+          "minute": 69,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Hany"
+        },
+        {
+          "id": 99,
+          "match_id": 41,
+          "team_id": 5,
+          "player_name": "Yasser",
+          "minute": 97,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Attia"
+        },
+        {
+          "id": 100,
+          "match_id": 41,
+          "team_id": 5,
+          "player_name": "Salah",
+          "minute": "120+4",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Zizo"
+        },
+        {
+          "id": 101,
+          "match_id": 41,
+          "team_id": 15,
+          "player_name": "Dossou",
+          "minute": 83,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 163,
+          "match_id": 41,
+          "team_id": 5,
+          "player_name": "Rabia",
+          "minute": 13,
+          "card_type": "yellow"
+        },
+        {
+          "id": 164,
+          "match_id": 41,
+          "team_id": 5,
+          "player_name": "Attia",
+          "minute": 29,
+          "card_type": "yellow"
+        },
+        {
+          "id": 165,
+          "match_id": 41,
+          "team_id": 5,
+          "player_name": "Fathi",
+          "minute": 79,
+          "card_type": "yellow"
+        },
+        {
+          "id": 166,
+          "match_id": 41,
+          "team_id": 5,
+          "player_name": "A. Fetouh",
+          "minute": 106,
+          "card_type": "yellow"
+        },
+        {
+          "id": 167,
+          "match_id": 41,
+          "team_id": 15,
+          "player_name": "Olaitan",
+          "minute": 27,
+          "card_type": "yellow"
+        },
+        {
+          "id": 168,
+          "match_id": 41,
+          "team_id": 15,
+          "player_name": "Tijani",
+          "minute": 101,
+          "card_type": "yellow"
+        },
+        {
+          "id": 169,
+          "match_id": 41,
+          "team_id": 15,
+          "player_name": "Attidjikou",
+          "minute": 108,
+          "card_type": "yellow"
+        },
+        {
+          "id": 170,
+          "match_id": 41,
+          "team_id": 15,
+          "player_name": "Ahlinvi",
+          "minute": 118,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "shots": {
+          "home": 15,
+          "away": 9
+        },
+        "shots_on_target": {
+          "home": 6,
+          "away": 3
+        },
+        "corners": {
+          "home": 8,
+          "away": 4
+        },
+        "fouls": {
+          "home": 10,
+          "away": 14
+        },
+        "attendance": 20191
+      }
+    },
+    {
+      "id": 42,
+      "home_team_id": 9,
+      "away_team_id": 23,
+      "home_score": 4,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-05T20:00:00Z",
+      "stadium": "Complexe sportif de Fès",
+      "city": "Fès",
+      "referee": "Abdou Abdel Mefire",
+      "goals": [
+        {
+          "id": 102,
+          "match_id": 42,
+          "team_id": 9,
+          "player_name": "Lookman",
+          "minute": 20,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Akor"
+        },
+        {
+          "id": 103,
+          "match_id": 42,
+          "team_id": 9,
+          "player_name": "Osimhen",
+          "minute": 25,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Akor"
+        },
+        {
+          "id": 104,
+          "match_id": 42,
+          "team_id": 9,
+          "player_name": "Osimhen",
+          "minute": 47,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Lookman"
+        },
+        {
+          "id": 105,
+          "match_id": 42,
+          "team_id": 9,
+          "player_name": "Akor",
+          "minute": 75,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Lookman"
+        }
+      ],
+      "cards": [
+        {
+          "id": 171,
+          "match_id": 42,
+          "team_id": 9,
+          "player_name": "Ndidi",
+          "minute": 38,
+          "card_type": "yellow"
+        },
+        {
+          "id": 172,
+          "match_id": 42,
+          "team_id": 9,
+          "player_name": "Onyeka",
+          "minute": "45+3",
+          "card_type": "yellow"
+        },
+        {
+          "id": 173,
+          "match_id": 42,
+          "team_id": 9,
+          "player_name": "Bassey",
+          "minute": "90+3",
+          "card_type": "yellow"
+        },
+        {
+          "id": 174,
+          "match_id": 42,
+          "team_id": 23,
+          "player_name": "Bangal",
+          "minute": 62,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "shots": {
+          "home": 16,
+          "away": 8
+        },
+        "shots_on_target": {
+          "home": 8,
+          "away": 2
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "fouls": {
+          "home": 10,
+          "away": 13
+        },
+        "attendance": 14593
+      }
+    },
+    {
+      "id": 43,
+      "home_team_id": 17,
+      "away_team_id": 14,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-06T17:00:00Z",
+      "stadium": "Stade Moulay Hassan",
+      "city": "Rabat",
+      "referee": "Mohamed Maarouf Eid Mansour",
+      "goals": [
+        {
+          "id": 106,
+          "match_id": 43,
+          "team_id": 17,
+          "player_name": "Boulbina",
+          "minute": 119,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Zerrouki"
+        }
+      ],
+      "cards": [
+        {
+          "id": 175,
+          "match_id": 43,
+          "team_id": 17,
+          "player_name": "Belghali",
+          "minute": 94,
+          "card_type": "yellow"
+        },
+        {
+          "id": 176,
+          "match_id": 43,
+          "team_id": 17,
+          "player_name": "Hadj Moussa",
+          "minute": 99,
+          "card_type": "yellow"
+        },
+        {
+          "id": 177,
+          "match_id": 43,
+          "team_id": 17,
+          "player_name": "Bounedjah",
+          "minute": 122,
+          "card_type": "yellow"
+        },
+        {
+          "id": 178,
+          "match_id": 43,
+          "team_id": 14,
+          "player_name": "Mbemba",
+          "minute": 101,
+          "card_type": "yellow"
+        },
+        {
+          "id": 179,
+          "match_id": 43,
+          "team_id": 14,
+          "player_name": "Kayembe",
+          "minute": 105,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "shots": {
+          "home": 14,
+          "away": 10
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 3
+        },
+        "corners": {
+          "home": 7,
+          "away": 4
+        },
+        "fouls": {
+          "home": 11,
+          "away": 13
+        },
+        "attendance": 18837
+      }
+    },
+    {
+      "id": 44,
+      "home_team_id": 21,
+      "away_team_id": 18,
+      "home_score": 3,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "round_of_16",
+      "date": "2026-01-06T20:00:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Mahmood Ali Mahmood Ismail",
+      "goals": [
+        {
+          "id": 107,
+          "match_id": 44,
+          "team_id": 21,
+          "player_name": "Amad",
+          "minute": 20,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 108,
+          "match_id": 44,
+          "team_id": 21,
+          "player_name": "Diomandé",
+          "minute": 32,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Amad"
+        },
+        {
+          "id": 109,
+          "match_id": 44,
+          "team_id": 21,
+          "player_name": "Touré",
+          "minute": 87,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 180,
+          "match_id": 44,
+          "team_id": 21,
+          "player_name": "Inao Oulaï",
+          "minute": 63,
+          "card_type": "yellow"
+        },
+        {
+          "id": 181,
+          "match_id": 44,
+          "team_id": 21,
+          "player_name": "Sangaré",
+          "minute": 66,
+          "card_type": "yellow"
+        },
+        {
+          "id": 182,
+          "match_id": 44,
+          "team_id": 18,
+          "player_name": "Lagano",
+          "minute": 5,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "shots": {
+          "home": 14,
+          "away": 9
+        },
+        "shots_on_target": {
+          "home": 6,
+          "away": 2
+        },
+        "corners": {
+          "home": 7,
+          "away": 4
+        },
+        "fouls": {
+          "home": 10,
+          "away": 12
+        },
+        "attendance": 24019
+      }
+    }
+  ]
+}

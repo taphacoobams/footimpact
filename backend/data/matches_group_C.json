@@ -1,0 +1,610 @@
+{
+  "matches": [
+    {
+      "id": 5,
+      "group_id": 3,
+      "home_team_id": 9,
+      "away_team_id": 11,
+      "home_score": 2,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-23T18:30:00Z",
+      "stadium": "Complexe sportif de Fès",
+      "city": "Fès",
+      "referee": "Dahane Beida",
+      "goals": [
+        {
+          "id": 24,
+          "match_id": 5,
+          "team_id": 9,
+          "player_name": "Ajayi",
+          "minute": 36,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Iwobi"
+        },
+        {
+          "id": 25,
+          "match_id": 5,
+          "team_id": 9,
+          "player_name": "Lookman",
+          "minute": 52,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Iwobi"
+        },
+        {
+          "id": 26,
+          "match_id": 5,
+          "team_id": 11,
+          "player_name": "M'Mombwa",
+          "minute": 50,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Miroshi"
+        }
+      ],
+      "cards": [
+        {
+          "id": 53,
+          "match_id": 5,
+          "team_id": 9,
+          "player_name": "Lookman",
+          "minute": 58,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 60,
+          "away": 40
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "shots_on_target": {
+          "home": 6,
+          "away": 2
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        },
+        "fouls": {
+          "home": 9,
+          "away": 12
+        },
+        "attendance": 11444
+      }
+    },
+    {
+      "id": 6,
+      "group_id": 3,
+      "home_team_id": 10,
+      "away_team_id": 12,
+      "home_score": 3,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-23T21:00:00Z",
+      "stadium": "Stade olympique de Rabat",
+      "city": "Rabat",
+      "referee": "Tanguy Patrice Mebiame",
+      "goals": [
+        {
+          "id": 27,
+          "match_id": 6,
+          "team_id": 10,
+          "player_name": "Skhiri",
+          "minute": 10,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mejbri"
+        },
+        {
+          "id": 28,
+          "match_id": 6,
+          "team_id": 10,
+          "player_name": "Achouri",
+          "minute": 40,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Abdi"
+        },
+        {
+          "id": 29,
+          "match_id": 6,
+          "team_id": 10,
+          "player_name": "Achouri",
+          "minute": 64,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 30,
+          "match_id": 6,
+          "team_id": 12,
+          "player_name": "Omedi",
+          "minute": "90+2",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 54,
+          "match_id": 6,
+          "team_id": 10,
+          "player_name": "Saad",
+          "minute": 50,
+          "card_type": "yellow"
+        },
+        {
+          "id": 55,
+          "match_id": 6,
+          "team_id": 12,
+          "player_name": "Kayondo",
+          "minute": 71,
+          "card_type": "yellow"
+        },
+        {
+          "id": 56,
+          "match_id": 6,
+          "team_id": 12,
+          "player_name": "Alhassan",
+          "minute": 71,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "shots": {
+          "home": 15,
+          "away": 8
+        },
+        "shots_on_target": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 7,
+          "away": 4
+        },
+        "fouls": {
+          "home": 8,
+          "away": 13
+        },
+        "attendance": 13387
+      }
+    },
+    {
+      "id": 17,
+      "group_id": 3,
+      "home_team_id": 9,
+      "away_team_id": 10,
+      "home_score": 3,
+      "away_score": 2,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-27T21:00:00Z",
+      "stadium": "Complexe sportif de Fès",
+      "city": "Fès",
+      "referee": "Boubou Traoré",
+      "goals": [
+        {
+          "id": 31,
+          "match_id": 17,
+          "team_id": 9,
+          "player_name": "Osimhen",
+          "minute": 44,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Lookman"
+        },
+        {
+          "id": 32,
+          "match_id": 17,
+          "team_id": 9,
+          "player_name": "Ndidi",
+          "minute": 50,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Lookman"
+        },
+        {
+          "id": 33,
+          "match_id": 17,
+          "team_id": 9,
+          "player_name": "Lookman",
+          "minute": 67,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Osimhen"
+        },
+        {
+          "id": 34,
+          "match_id": 17,
+          "team_id": 10,
+          "player_name": "Talbi",
+          "minute": 74,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mejbri"
+        },
+        {
+          "id": 35,
+          "match_id": 17,
+          "team_id": 10,
+          "player_name": "Abdi",
+          "minute": 87,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 57,
+          "match_id": 17,
+          "team_id": 9,
+          "player_name": "Osimhen",
+          "minute": 44,
+          "card_type": "yellow"
+        },
+        {
+          "id": 58,
+          "match_id": 17,
+          "team_id": 9,
+          "player_name": "Ajayi",
+          "minute": 56,
+          "card_type": "yellow"
+        },
+        {
+          "id": 59,
+          "match_id": 17,
+          "team_id": 9,
+          "player_name": "Nwabali",
+          "minute": "90+6",
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 53,
+          "away": 47
+        },
+        "shots": {
+          "home": 14,
+          "away": 12
+        },
+        "shots_on_target": {
+          "home": 7,
+          "away": 5
+        },
+        "corners": {
+          "home": 6,
+          "away": 5
+        },
+        "fouls": {
+          "home": 11,
+          "away": 10
+        },
+        "attendance": 25544
+      }
+    },
+    {
+      "id": 18,
+      "group_id": 3,
+      "home_team_id": 12,
+      "away_team_id": 11,
+      "home_score": 1,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-27T18:30:00Z",
+      "stadium": "Stade Al Medina",
+      "city": "Rabat",
+      "referee": "Jalal Jayed",
+      "goals": [
+        {
+          "id": 36,
+          "match_id": 18,
+          "team_id": 12,
+          "player_name": "Ikpeazu",
+          "minute": 80,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Omedi"
+        },
+        {
+          "id": 37,
+          "match_id": 18,
+          "team_id": 11,
+          "player_name": "Msuva",
+          "minute": 59,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 60,
+          "match_id": 18,
+          "team_id": 12,
+          "player_name": "Semakula",
+          "minute": "45+5",
+          "card_type": "yellow"
+        },
+        {
+          "id": 61,
+          "match_id": 18,
+          "team_id": 12,
+          "player_name": "Onyango",
+          "minute": 71,
+          "card_type": "yellow"
+        },
+        {
+          "id": 62,
+          "match_id": 18,
+          "team_id": 12,
+          "player_name": "Ikpeazu",
+          "minute": "90+4",
+          "card_type": "yellow"
+        },
+        {
+          "id": 63,
+          "match_id": 18,
+          "team_id": 11,
+          "player_name": "Job",
+          "minute": 73,
+          "card_type": "yellow"
+        },
+        {
+          "id": 64,
+          "match_id": 18,
+          "team_id": 11,
+          "player_name": "Mnoga",
+          "minute": 88,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 10,
+          "away": 12
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 4
+        },
+        "corners": {
+          "home": 4,
+          "away": 6
+        },
+        "fouls": {
+          "home": 13,
+          "away": 11
+        },
+        "attendance": 10540
+      }
+    },
+    {
+      "id": 29,
+      "group_id": 3,
+      "home_team_id": 12,
+      "away_team_id": 9,
+      "home_score": 1,
+      "away_score": 3,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-30T17:00:00Z",
+      "stadium": "Complexe sportif de Fès",
+      "city": "Fès",
+      "referee": "Djindo Louis Houngnandande",
+      "goals": [
+        {
+          "id": 38,
+          "match_id": 29,
+          "team_id": 12,
+          "player_name": "Mato",
+          "minute": 75,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Okello"
+        },
+        {
+          "id": 39,
+          "match_id": 29,
+          "team_id": 9,
+          "player_name": "Onuachu",
+          "minute": 28,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Dele-Bashiru"
+        },
+        {
+          "id": 40,
+          "match_id": 29,
+          "team_id": 9,
+          "player_name": "Onyedika",
+          "minute": 62,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Chukwueze"
+        },
+        {
+          "id": 41,
+          "match_id": 29,
+          "team_id": 9,
+          "player_name": "Onyedika",
+          "minute": 67,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Chukwueze"
+        }
+      ],
+      "cards": [
+        {
+          "id": 65,
+          "match_id": 29,
+          "team_id": 12,
+          "player_name": "Salim",
+          "minute": 56,
+          "card_type": "red"
+        },
+        {
+          "id": 66,
+          "match_id": 29,
+          "team_id": 12,
+          "player_name": "Ikpeazu",
+          "minute": 66,
+          "card_type": "yellow"
+        },
+        {
+          "id": 67,
+          "match_id": 29,
+          "team_id": 9,
+          "player_name": "Bassey",
+          "minute": 4,
+          "card_type": "yellow"
+        },
+        {
+          "id": 68,
+          "match_id": 29,
+          "team_id": 9,
+          "player_name": "Awaziem",
+          "minute": 90,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "shots": {
+          "home": 7,
+          "away": 16
+        },
+        "shots_on_target": {
+          "home": 2,
+          "away": 8
+        },
+        "corners": {
+          "home": 3,
+          "away": 9
+        },
+        "fouls": {
+          "home": 14,
+          "away": 8
+        },
+        "attendance": 11545
+      }
+    },
+    {
+      "id": 30,
+      "group_id": 3,
+      "home_team_id": 11,
+      "away_team_id": 10,
+      "home_score": 1,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-30T17:00:00Z",
+      "stadium": "Stade olympique de Rabat",
+      "city": "Rabat",
+      "referee": "Jean-Jacques Ndala",
+      "goals": [
+        {
+          "id": 42,
+          "match_id": 30,
+          "team_id": 11,
+          "player_name": "Salum",
+          "minute": 48,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Miroshi"
+        },
+        {
+          "id": 43,
+          "match_id": 30,
+          "team_id": 10,
+          "player_name": "Gharbi",
+          "minute": 43,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 69,
+          "match_id": 30,
+          "team_id": 11,
+          "player_name": "Hamad",
+          "minute": 41,
+          "card_type": "yellow"
+        },
+        {
+          "id": 70,
+          "match_id": 30,
+          "team_id": 11,
+          "player_name": "Mwamnyeto",
+          "minute": 57,
+          "card_type": "yellow"
+        },
+        {
+          "id": 71,
+          "match_id": 30,
+          "team_id": 11,
+          "player_name": "Msuva",
+          "minute": 59,
+          "card_type": "yellow"
+        },
+        {
+          "id": 72,
+          "match_id": 30,
+          "team_id": 10,
+          "player_name": "Valery",
+          "minute": 31,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "shots": {
+          "home": 10,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 5
+        },
+        "corners": {
+          "home": 4,
+          "away": 7
+        },
+        "fouls": {
+          "home": 12,
+          "away": 9
+        },
+        "attendance": 15205
+      }
+    }
+  ]
+}

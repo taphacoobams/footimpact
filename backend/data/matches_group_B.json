@@ -1,0 +1,590 @@
+{
+  "matches": [
+    {
+      "id": 3,
+      "group_id": 2,
+      "home_team_id": 5,
+      "away_team_id": 8,
+      "home_score": 2,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-22T21:00:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Issa Sy",
+      "goals": [
+        {
+          "id": 10,
+          "match_id": 3,
+          "team_id": 5,
+          "player_name": "Marmoush",
+          "minute": 64,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Hamdy"
+        },
+        {
+          "id": 11,
+          "match_id": 3,
+          "team_id": 5,
+          "player_name": "Salah",
+          "minute": "90+1",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mohamed"
+        },
+        {
+          "id": 12,
+          "match_id": 3,
+          "team_id": 8,
+          "player_name": "Dube",
+          "minute": 20,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Jalai"
+        }
+      ],
+      "cards": [
+        {
+          "id": 28,
+          "match_id": 3,
+          "team_id": 5,
+          "player_name": "Attia",
+          "minute": 33,
+          "card_type": "yellow"
+        },
+        {
+          "id": 29,
+          "match_id": 3,
+          "team_id": 5,
+          "player_name": "Trézéguet",
+          "minute": 44,
+          "card_type": "yellow"
+        },
+        {
+          "id": 30,
+          "match_id": 3,
+          "team_id": 8,
+          "player_name": "Navaya",
+          "minute": 7,
+          "card_type": "yellow"
+        },
+        {
+          "id": 31,
+          "match_id": 3,
+          "team_id": 8,
+          "player_name": "Murwira",
+          "minute": 57,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "shots": {
+          "home": 15,
+          "away": 8
+        },
+        "shots_on_target": {
+          "home": 6,
+          "away": 3
+        },
+        "corners": {
+          "home": 7,
+          "away": 4
+        },
+        "fouls": {
+          "home": 9,
+          "away": 13
+        },
+        "attendance": 28199
+      }
+    },
+    {
+      "id": 4,
+      "group_id": 2,
+      "home_team_id": 6,
+      "away_team_id": 7,
+      "home_score": 2,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-22T18:00:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Mahmood Ismail",
+      "goals": [
+        {
+          "id": 13,
+          "match_id": 4,
+          "team_id": 6,
+          "player_name": "Appollis",
+          "minute": 21,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Foster"
+        },
+        {
+          "id": 14,
+          "match_id": 4,
+          "team_id": 6,
+          "player_name": "Foster",
+          "minute": 79,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Moremi"
+        },
+        {
+          "id": 15,
+          "match_id": 4,
+          "team_id": 7,
+          "player_name": "Show",
+          "minute": 35,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Fredy"
+        }
+      ],
+      "cards": [
+        {
+          "id": 32,
+          "match_id": 4,
+          "team_id": 6,
+          "player_name": "Modiba",
+          "minute": 41,
+          "card_type": "yellow"
+        },
+        {
+          "id": 33,
+          "match_id": 4,
+          "team_id": 6,
+          "player_name": "Sithole",
+          "minute": "45+3",
+          "card_type": "yellow"
+        },
+        {
+          "id": 34,
+          "match_id": 4,
+          "team_id": 7,
+          "player_name": "Carneiro",
+          "minute": 32,
+          "card_type": "yellow"
+        },
+        {
+          "id": 35,
+          "match_id": 4,
+          "team_id": 7,
+          "player_name": "Nteka",
+          "minute": 88,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 53,
+          "away": 47
+        },
+        "shots": {
+          "home": 13,
+          "away": 10
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 5
+        },
+        "fouls": {
+          "home": 11,
+          "away": 13
+        },
+        "attendance": 4013
+      }
+    },
+    {
+      "id": 15,
+      "group_id": 2,
+      "home_team_id": 5,
+      "away_team_id": 6,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-26T16:00:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Pacifique Ndabihawenimana",
+      "goals": [
+        {
+          "id": 16,
+          "match_id": 15,
+          "team_id": 5,
+          "player_name": "Salah",
+          "minute": 45,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 36,
+          "match_id": 15,
+          "team_id": 5,
+          "player_name": "Hany",
+          "minute": 30,
+          "card_type": "yellow"
+        },
+        {
+          "id": 37,
+          "match_id": 15,
+          "team_id": 5,
+          "player_name": "Hany",
+          "minute": "45+2",
+          "card_type": "yellow",
+          "second_yellow": true
+        },
+        {
+          "id": 38,
+          "match_id": 15,
+          "team_id": 6,
+          "player_name": "Mokoena",
+          "minute": 20,
+          "card_type": "yellow"
+        },
+        {
+          "id": 39,
+          "match_id": 15,
+          "team_id": 6,
+          "player_name": "Foster",
+          "minute": 43,
+          "card_type": "yellow"
+        },
+        {
+          "id": 40,
+          "match_id": 15,
+          "team_id": 6,
+          "player_name": "Mudau",
+          "minute": 43,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "shots": {
+          "home": 10,
+          "away": 12
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 4
+        },
+        "corners": {
+          "home": 5,
+          "away": 6
+        },
+        "fouls": {
+          "home": 12,
+          "away": 10
+        },
+        "attendance": 40219
+      }
+    },
+    {
+      "id": 16,
+      "group_id": 2,
+      "home_team_id": 7,
+      "away_team_id": 8,
+      "home_score": 1,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-26T13:30:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Peter Waweru Kamaku",
+      "goals": [
+        {
+          "id": 17,
+          "match_id": 16,
+          "team_id": 7,
+          "player_name": "Dala",
+          "minute": 24,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Show"
+        },
+        {
+          "id": 18,
+          "match_id": 16,
+          "team_id": 8,
+          "player_name": "Musona",
+          "minute": "45+6",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Antonio"
+        }
+      ],
+      "cards": [
+        {
+          "id": 41,
+          "match_id": 16,
+          "team_id": 7,
+          "player_name": "Show",
+          "minute": 4,
+          "card_type": "yellow"
+        },
+        {
+          "id": 42,
+          "match_id": 16,
+          "team_id": 7,
+          "player_name": "Luvumbo",
+          "minute": 76,
+          "card_type": "yellow"
+        },
+        {
+          "id": 43,
+          "match_id": 16,
+          "team_id": 7,
+          "player_name": "Maestro",
+          "minute": 83,
+          "card_type": "yellow"
+        },
+        {
+          "id": 44,
+          "match_id": 16,
+          "team_id": 8,
+          "player_name": "Lunga",
+          "minute": 38,
+          "card_type": "yellow"
+        },
+        {
+          "id": 45,
+          "match_id": 16,
+          "team_id": 8,
+          "player_name": "Dube",
+          "minute": 49,
+          "card_type": "yellow"
+        },
+        {
+          "id": 46,
+          "match_id": 16,
+          "team_id": 8,
+          "player_name": "Fabisch",
+          "minute": 61,
+          "card_type": "yellow"
+        },
+        {
+          "id": 47,
+          "match_id": 16,
+          "team_id": 8,
+          "player_name": "Wadi",
+          "minute": 82,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "shots": {
+          "home": 12,
+          "away": 11
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 3
+        },
+        "corners": {
+          "home": 6,
+          "away": 5
+        },
+        "fouls": {
+          "home": 10,
+          "away": 14
+        },
+        "attendance": 5110
+      }
+    },
+    {
+      "id": 27,
+      "group_id": 2,
+      "home_team_id": 7,
+      "away_team_id": 5,
+      "home_score": 0,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-29T17:00:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Clément Franklin Kpan",
+      "goals": [],
+      "cards": [
+        {
+          "id": 48,
+          "match_id": 27,
+          "team_id": 7,
+          "player_name": "Banza",
+          "minute": 27,
+          "card_type": "yellow"
+        },
+        {
+          "id": 49,
+          "match_id": 27,
+          "team_id": 5,
+          "player_name": "Adel",
+          "minute": 25,
+          "card_type": "yellow"
+        },
+        {
+          "id": 50,
+          "match_id": 27,
+          "team_id": 5,
+          "player_name": "Ibrahim",
+          "minute": 70,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "shots": {
+          "home": 9,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 3,
+          "away": 5
+        },
+        "corners": {
+          "home": 4,
+          "away": 7
+        },
+        "fouls": {
+          "home": 12,
+          "away": 9
+        },
+        "attendance": 16090
+      }
+    },
+    {
+      "id": 28,
+      "group_id": 2,
+      "home_team_id": 8,
+      "away_team_id": 6,
+      "home_score": 2,
+      "away_score": 3,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-29T17:00:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Mustapha Kechchaf",
+      "goals": [
+        {
+          "id": 19,
+          "match_id": 28,
+          "team_id": 8,
+          "player_name": "Maswanhise",
+          "minute": 19,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Fabisch"
+        },
+        {
+          "id": 20,
+          "match_id": 28,
+          "team_id": 8,
+          "player_name": "Modiba",
+          "minute": 73,
+          "is_penalty": false,
+          "is_own_goal": true,
+          "assist_player_name": null
+        },
+        {
+          "id": 21,
+          "match_id": 28,
+          "team_id": 6,
+          "player_name": "Moremi",
+          "minute": 7,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Foster"
+        },
+        {
+          "id": 22,
+          "match_id": 28,
+          "team_id": 6,
+          "player_name": "Foster",
+          "minute": 50,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 23,
+          "match_id": 28,
+          "team_id": 6,
+          "player_name": "Appollis",
+          "minute": 82,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 51,
+          "match_id": 28,
+          "team_id": 8,
+          "player_name": "Nakamba",
+          "minute": 81,
+          "card_type": "yellow"
+        },
+        {
+          "id": 52,
+          "match_id": 28,
+          "team_id": 6,
+          "player_name": "Mbule",
+          "minute": 34,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "shots": {
+          "home": 11,
+          "away": 14
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 6
+        },
+        "corners": {
+          "home": 5,
+          "away": 7
+        },
+        "fouls": {
+          "home": 11,
+          "away": 9
+        },
+        "attendance": 9235
+      }
+    }
+  ]
+}

@@ -1,0 +1,1508 @@
+{
+  "competition": "Coupe d'Afrique des Nations 2025",
+  "host_country": "Maroc",
+  "period": "21 décembre 2025 – 18 janvier 2026",
+  "champion": "Sénégal",
+  "runner_up": "Maroc",
+  "third_place": "Nigeria",
+  "fourth_place": "Égypte",
+  "groups": [
+    {
+      "group": "A",
+      "standings": [
+        {"rank": 1, "team": "Maroc", "pts": 7, "mp": 3, "w": 2, "d": 1, "l": 0, "gf": 6, "ga": 1, "gd": 5},
+        {"rank": 2, "team": "Mali", "pts": 3, "mp": 3, "w": 0, "d": 3, "l": 0, "gf": 2, "ga": 2, "gd": 0},
+        {"rank": 3, "team": "Comores", "pts": 2, "mp": 3, "w": 0, "d": 2, "l": 1, "gf": 0, "ga": 2, "gd": -2},
+        {"rank": 4, "team": "Zambie", "pts": 2, "mp": 3, "w": 0, "d": 2, "l": 1, "gf": 1, "ga": 4, "gd": -3}
+      ],
+      "matches": [
+        {
+          "id": 1,
+          "date": "2025-12-21",
+          "time": "20:00",
+          "home": "Maroc",
+          "score": "2-0",
+          "away": "Comores",
+          "city": "Rabat",
+          "venue": "Stade Prince Moulay Abdellah",
+          "referee": "Jean-Jacques Ndala",
+          "goals_home": [
+            {"player": "Brahim", "min": 55},
+            {"player": "El Kaabi", "min": 74, "assist": "Salah-Eddine"}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Brahim", "min": "45+3", "type": "yellow"},
+            {"team": "home", "player": "El Yamiq", "min": 78, "type": "yellow"},
+            {"team": "home", "player": "Amrabat", "min": 90, "type": "yellow"},
+            {"team": "away", "player": "Kari", "min": 36, "type": "yellow"}
+          ],
+          "attendance": 60180
+        },
+        {
+          "id": 2,
+          "date": "2025-12-22",
+          "time": "15:00",
+          "home": "Mali",
+          "score": "1-1",
+          "away": "Zambie",
+          "city": "Casablanca",
+          "venue": "Stade Mohammed-V",
+          "referee": "Omar Abdulkadir Artan",
+          "goals_home": [
+            {"player": "Sinayoko", "min": 61}
+          ],
+          "goals_away": [
+            {"player": "Daka", "min": "90+2", "assist": "M. Banda"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Dieng", "min": 65, "type": "yellow"},
+            {"team": "away", "player": "Simukonda", "min": 69, "type": "yellow"}
+          ],
+          "attendance": 10124
+        },
+        {
+          "id": 13,
+          "date": "2025-12-26",
+          "time": "21:00",
+          "home": "Maroc",
+          "score": "1-1",
+          "away": "Mali",
+          "city": "Rabat",
+          "venue": "Stade Prince Moulay Abdellah",
+          "referee": "Abdou Abdel Mefire",
+          "goals_home": [
+            {"player": "Brahim", "min": "45+5", "penalty": true}
+          ],
+          "goals_away": [
+            {"player": "Sinayoko", "min": 64, "penalty": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Aguerd", "min": 52, "type": "yellow"},
+            {"team": "away", "player": "Camara", "min": 22, "type": "yellow"},
+            {"team": "away", "player": "Dieng", "min": "45+4", "type": "yellow"},
+            {"team": "away", "player": "Coulibaly", "min": 50, "type": "yellow"},
+            {"team": "away", "player": "M.Doumbia", "min": 51, "type": "yellow"},
+            {"team": "away", "player": "Sinayoko", "min": 63, "type": "yellow"},
+            {"team": "away", "player": "Diarra", "min": 82, "type": "yellow"},
+            {"team": "away", "player": "K. Doumbia", "min": "90+2", "type": "yellow"},
+            {"team": "away", "player": "Nene", "min": "90+7", "type": "yellow"}
+          ],
+          "attendance": 63844
+        },
+        {
+          "id": 14,
+          "date": "2025-12-26",
+          "time": "18:30",
+          "home": "Zambie",
+          "score": "0-0",
+          "away": "Comores",
+          "city": "Casablanca",
+          "venue": "Stade Mohammed-V",
+          "referee": "Ahmad Imtehaz Heeralall",
+          "goals_home": [],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Chanda", "min": 55, "type": "yellow"},
+            {"team": "home", "player": "Lahne", "min": "90+5", "type": "yellow"}
+          ],
+          "attendance": 7829
+        },
+        {
+          "id": 25,
+          "date": "2025-12-29",
+          "time": "20:00",
+          "home": "Zambie",
+          "score": "0-3",
+          "away": "Maroc",
+          "city": "Rabat",
+          "venue": "Stade Prince Moulay Abdellah",
+          "referee": "Issa Sy",
+          "goals_home": [],
+          "goals_away": [
+            {"player": "El Kaabi", "min": 9, "assist": "Ounahi"},
+            {"player": "Brahim", "min": 27, "assist": "Ezzalzouli"},
+            {"player": "El Kaabi", "min": 50, "assist": "Ounahi"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Chaiwa", "min": 29, "type": "yellow"},
+            {"team": "home", "player": "Chongo", "min": 39, "type": "yellow"},
+            {"team": "home", "player": "Mandanji", "min": 55, "type": "yellow"},
+            {"team": "home", "player": "Hamansenya", "min": 85, "type": "yellow"},
+            {"team": "away", "player": "Ounahi", "min": "90+3", "type": "yellow"}
+          ],
+          "attendance": 62532
+        },
+        {
+          "id": 26,
+          "date": "2025-12-29",
+          "time": "20:00",
+          "home": "Comores",
+          "score": "0-0",
+          "away": "Mali",
+          "city": "Casablanca",
+          "venue": "Stade Mohammed-V",
+          "referee": "Alhadji Allaou Mahamat",
+          "goals_home": [],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Toibibou", "min": 34, "type": "yellow"},
+            {"team": "home", "player": "Boura", "min": 79, "type": "yellow"},
+            {"team": "home", "player": "El Fardou", "min": "90+1", "type": "yellow"},
+            {"team": "away", "player": "Camara", "min": 47, "type": "yellow"},
+            {"team": "away", "player": "Haidara", "min": 88, "type": "red"}
+          ],
+          "attendance": 8842
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "standings": [
+        {"rank": 1, "team": "Égypte", "pts": 7, "mp": 3, "w": 2, "d": 1, "l": 0, "gf": 3, "ga": 1, "gd": 2},
+        {"rank": 2, "team": "Afrique du Sud", "pts": 6, "mp": 3, "w": 2, "d": 0, "l": 1, "gf": 5, "ga": 4, "gd": 1},
+        {"rank": 3, "team": "Angola", "pts": 2, "mp": 3, "w": 0, "d": 2, "l": 1, "gf": 2, "ga": 3, "gd": -1},
+        {"rank": 4, "team": "Zimbabwe", "pts": 1, "mp": 3, "w": 0, "d": 1, "l": 2, "gf": 4, "ga": 6, "gd": -2}
+      ],
+      "matches": [
+        {
+          "id": 3,
+          "date": "2025-12-22",
+          "time": "21:00",
+          "home": "Égypte",
+          "score": "2-1",
+          "away": "Zimbabwe",
+          "city": "Agadir",
+          "venue": "Stade Adrar",
+          "referee": "Issa Sy",
+          "goals_home": [
+            {"player": "Marmoush", "min": 64, "assist": "Hamdy"},
+            {"player": "Salah", "min": "90+1", "assist": "Mohamed"}
+          ],
+          "goals_away": [
+            {"player": "Dube", "min": 20, "assist": "Jalai"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Attia", "min": 33, "type": "yellow"},
+            {"team": "home", "player": "Trézéguet", "min": 44, "type": "yellow"},
+            {"team": "away", "player": "Navaya", "min": 7, "type": "yellow"},
+            {"team": "away", "player": "Murwira", "min": 57, "type": "yellow"}
+          ],
+          "attendance": 28199
+        },
+        {
+          "id": 4,
+          "date": "2025-12-22",
+          "time": "18:00",
+          "home": "Afrique du Sud",
+          "score": "2-1",
+          "away": "Angola",
+          "city": "Marrakech",
+          "venue": "Stade de Marrakech",
+          "referee": "Mahmood Ismail",
+          "goals_home": [
+            {"player": "Appollis", "min": 21, "assist": "Foster"},
+            {"player": "Foster", "min": 79, "assist": "Moremi"}
+          ],
+          "goals_away": [
+            {"player": "Show", "min": 35, "assist": "Fredy"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Modiba", "min": 41, "type": "yellow"},
+            {"team": "home", "player": "Sithole", "min": "45+3", "type": "yellow"},
+            {"team": "away", "player": "Carneiro", "min": 32, "type": "yellow"},
+            {"team": "away", "player": "Nteka", "min": 88, "type": "yellow"}
+          ],
+          "attendance": 4013
+        },
+        {
+          "id": 15,
+          "date": "2025-12-26",
+          "time": "16:00",
+          "home": "Égypte",
+          "score": "1-0",
+          "away": "Afrique du Sud",
+          "city": "Agadir",
+          "venue": "Stade Adrar",
+          "referee": "Pacifique Ndabihawenimana",
+          "goals_home": [
+            {"player": "Salah", "min": 45, "penalty": true}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Hany", "min": 30, "type": "yellow"},
+            {"team": "home", "player": "Hany", "min": "45+2", "type": "yellow", "second_yellow": true},
+            {"team": "away", "player": "Mokoena", "min": 20, "type": "yellow"},
+            {"team": "away", "player": "Foster", "min": 43, "type": "yellow"},
+            {"team": "away", "player": "Mudau", "min": 43, "type": "yellow"}
+          ],
+          "attendance": 40219
+        },
+        {
+          "id": 16,
+          "date": "2025-12-26",
+          "time": "13:30",
+          "home": "Angola",
+          "score": "1-1",
+          "away": "Zimbabwe",
+          "city": "Marrakech",
+          "venue": "Stade de Marrakech",
+          "referee": "Peter Waweru Kamaku",
+          "goals_home": [
+            {"player": "Dala", "min": 24, "assist": "Show"}
+          ],
+          "goals_away": [
+            {"player": "Musona", "min": "45+6", "assist": "Antonio"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Show", "min": 4, "type": "yellow"},
+            {"team": "home", "player": "Luvumbo", "min": 76, "type": "yellow"},
+            {"team": "home", "player": "Maestro", "min": 83, "type": "yellow"},
+            {"team": "away", "player": "Lunga", "min": 38, "type": "yellow"},
+            {"team": "away", "player": "Dube", "min": 49, "type": "yellow"},
+            {"team": "away", "player": "Fabisch", "min": 61, "type": "yellow"},
+            {"team": "away", "player": "Wadi", "min": 82, "type": "yellow"}
+          ],
+          "attendance": 5110
+        },
+        {
+          "id": 27,
+          "date": "2025-12-29",
+          "time": "17:00",
+          "home": "Angola",
+          "score": "0-0",
+          "away": "Égypte",
+          "city": "Agadir",
+          "venue": "Stade Adrar",
+          "referee": "Clément Franklin Kpan",
+          "goals_home": [],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Banza", "min": 27, "type": "yellow"},
+            {"team": "away", "player": "Adel", "min": 25, "type": "yellow"},
+            {"team": "away", "player": "Ibrahim", "min": 70, "type": "yellow"}
+          ],
+          "attendance": 16090
+        },
+        {
+          "id": 28,
+          "date": "2025-12-29",
+          "time": "17:00",
+          "home": "Zimbabwe",
+          "score": "2-3",
+          "away": "Afrique du Sud",
+          "city": "Marrakech",
+          "venue": "Stade de Marrakech",
+          "referee": "Mustapha Kechchaf",
+          "goals_home": [
+            {"player": "Maswanhise", "min": 19, "assist": "Fabisch"},
+            {"player": "Modiba", "min": 73, "csc": true}
+          ],
+          "goals_away": [
+            {"player": "Moremi", "min": 7, "assist": "Foster"},
+            {"player": "Foster", "min": 50},
+            {"player": "Appollis", "min": 82, "penalty": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Nakamba", "min": 81, "type": "yellow"},
+            {"team": "away", "player": "Mbule", "min": 34, "type": "yellow"}
+          ],
+          "attendance": 9235
+        }
+      ]
+    },
+    {
+      "group": "C",
+      "standings": [
+        {"rank": 1, "team": "Nigeria", "pts": 9, "mp": 3, "w": 3, "d": 0, "l": 0, "gf": 8, "ga": 4, "gd": 4},
+        {"rank": 2, "team": "Tunisie", "pts": 4, "mp": 3, "w": 1, "d": 1, "l": 1, "gf": 6, "ga": 5, "gd": 1},
+        {"rank": 3, "team": "Tanzanie", "pts": 2, "mp": 3, "w": 0, "d": 2, "l": 1, "gf": 3, "ga": 4, "gd": -1},
+        {"rank": 4, "team": "Ouganda", "pts": 1, "mp": 3, "w": 0, "d": 1, "l": 2, "gf": 3, "ga": 7, "gd": -4}
+      ],
+      "matches": [
+        {
+          "id": 5,
+          "date": "2025-12-23",
+          "time": "18:30",
+          "home": "Nigeria",
+          "score": "2-1",
+          "away": "Tanzanie",
+          "city": "Fès",
+          "venue": "Complexe sportif de Fès",
+          "referee": "Dahane Beida",
+          "goals_home": [
+            {"player": "Ajayi", "min": 36, "assist": "Iwobi"},
+            {"player": "Lookman", "min": 52, "assist": "Iwobi"}
+          ],
+          "goals_away": [
+            {"player": "M'Mombwa", "min": 50, "assist": "Miroshi"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Lookman", "min": 58, "type": "yellow"}
+          ],
+          "attendance": 11444
+        },
+        {
+          "id": 6,
+          "date": "2025-12-23",
+          "time": "21:00",
+          "home": "Tunisie",
+          "score": "3-1",
+          "away": "Ouganda",
+          "city": "Rabat",
+          "venue": "Stade olympique de Rabat",
+          "referee": "Tanguy Patrice Mebiame",
+          "goals_home": [
+            {"player": "Skhiri", "min": 10, "assist": "Mejbri"},
+            {"player": "Achouri", "min": 40, "assist": "Abdi"},
+            {"player": "Achouri", "min": 64}
+          ],
+          "goals_away": [
+            {"player": "Omedi", "min": "90+2"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Saad", "min": 50, "type": "yellow"},
+            {"team": "away", "player": "Kayondo", "min": 71, "type": "yellow"},
+            {"team": "away", "player": "Alhassan", "min": 71, "type": "yellow"}
+          ],
+          "attendance": 13387
+        },
+        {
+          "id": 17,
+          "date": "2025-12-27",
+          "time": "21:00",
+          "home": "Nigeria",
+          "score": "3-2",
+          "away": "Tunisie",
+          "city": "Fès",
+          "venue": "Complexe sportif de Fès",
+          "referee": "Boubou Traoré",
+          "goals_home": [
+            {"player": "Osimhen", "min": 44, "assist": "Lookman"},
+            {"player": "Ndidi", "min": 50, "assist": "Lookman"},
+            {"player": "Lookman", "min": 67, "assist": "Osimhen"}
+          ],
+          "goals_away": [
+            {"player": "Talbi", "min": 74, "assist": "Mejbri"},
+            {"player": "Abdi", "min": 87, "penalty": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Osimhen", "min": 44, "type": "yellow"},
+            {"team": "home", "player": "Ajayi", "min": 56, "type": "yellow"},
+            {"team": "home", "player": "Nwabali", "min": "90+6", "type": "yellow"}
+          ],
+          "attendance": 25544
+        },
+        {
+          "id": 18,
+          "date": "2025-12-27",
+          "time": "18:30",
+          "home": "Ouganda",
+          "score": "1-1",
+          "away": "Tanzanie",
+          "city": "Rabat",
+          "venue": "Stade Al Medina",
+          "referee": "Jalal Jayed",
+          "goals_home": [
+            {"player": "Ikpeazu", "min": 80, "assist": "Omedi"}
+          ],
+          "goals_away": [
+            {"player": "Msuva", "min": 59, "penalty": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Semakula", "min": "45+5", "type": "yellow"},
+            {"team": "home", "player": "Onyango", "min": 71, "type": "yellow"},
+            {"team": "home", "player": "Ikpeazu", "min": "90+4", "type": "yellow"},
+            {"team": "away", "player": "Job", "min": 73, "type": "yellow"},
+            {"team": "away", "player": "Mnoga", "min": 88, "type": "yellow"}
+          ],
+          "attendance": 10540
+        },
+        {
+          "id": 29,
+          "date": "2025-12-30",
+          "time": "17:00",
+          "home": "Ouganda",
+          "score": "1-3",
+          "away": "Nigeria",
+          "city": "Fès",
+          "venue": "Complexe sportif de Fès",
+          "referee": "Djindo Louis Houngnandande",
+          "goals_home": [
+            {"player": "Mato", "min": 75, "assist": "Okello"}
+          ],
+          "goals_away": [
+            {"player": "Onuachu", "min": 28, "assist": "Dele-Bashiru"},
+            {"player": "Onyedika", "min": 62, "assist": "Chukwueze"},
+            {"player": "Onyedika", "min": 67, "assist": "Chukwueze"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Salim", "min": 56, "type": "red"},
+            {"team": "home", "player": "Ikpeazu", "min": 66, "type": "yellow"},
+            {"team": "away", "player": "Bassey", "min": 4, "type": "yellow"},
+            {"team": "away", "player": "Awaziem", "min": 90, "type": "yellow"}
+          ],
+          "attendance": 11545
+        },
+        {
+          "id": 30,
+          "date": "2025-12-30",
+          "time": "17:00",
+          "home": "Tanzanie",
+          "score": "1-1",
+          "away": "Tunisie",
+          "city": "Rabat",
+          "venue": "Stade olympique de Rabat",
+          "referee": "Jean-Jacques Ndala",
+          "goals_home": [
+            {"player": "Salum", "min": 48, "assist": "Miroshi"}
+          ],
+          "goals_away": [
+            {"player": "Gharbi", "min": 43, "penalty": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Hamad", "min": 41, "type": "yellow"},
+            {"team": "home", "player": "Mwamnyeto", "min": 57, "type": "yellow"},
+            {"team": "home", "player": "Msuva", "min": 59, "type": "yellow"},
+            {"team": "away", "player": "Valery", "min": 31, "type": "yellow"}
+          ],
+          "attendance": 15205
+        }
+      ]
+    },
+    {
+      "group": "D",
+      "standings": [
+        {"rank": 1, "team": "Sénégal", "pts": 7, "mp": 3, "w": 2, "d": 1, "l": 0, "gf": 7, "ga": 1, "gd": 6},
+        {"rank": 2, "team": "RD Congo", "pts": 7, "mp": 3, "w": 2, "d": 1, "l": 0, "gf": 5, "ga": 1, "gd": 4},
+        {"rank": 3, "team": "Bénin", "pts": 3, "mp": 3, "w": 1, "d": 0, "l": 2, "gf": 1, "ga": 4, "gd": -3},
+        {"rank": 4, "team": "Botswana", "pts": 0, "mp": 3, "w": 0, "d": 0, "l": 3, "gf": 0, "ga": 7, "gd": -7}
+      ],
+      "matches": [
+        {
+          "id": 7,
+          "date": "2025-12-23",
+          "time": "16:00",
+          "home": "Sénégal",
+          "score": "3-0",
+          "away": "Botswana",
+          "city": "Tanger",
+          "venue": "Stade Ibn-Batouta",
+          "referee": "Abdelaziz Bouh",
+          "goals_home": [
+            {"player": "Jackson", "min": 40, "assist": "Jakobs"},
+            {"player": "Jackson", "min": 58, "assist": "Sarr"},
+            {"player": "Ndiaye", "min": 90, "assist": "Sabaly"}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Diatta", "min": 44, "type": "yellow"},
+            {"team": "away", "player": "Mohutsiwa", "min": 35, "type": "yellow"},
+            {"team": "away", "player": "Kebatho", "min": 51, "type": "yellow"}
+          ],
+          "attendance": 18591
+        },
+        {
+          "id": 8,
+          "date": "2025-12-23",
+          "time": "13:30",
+          "home": "RD Congo",
+          "score": "1-0",
+          "away": "Bénin",
+          "city": "Rabat",
+          "venue": "Stade Al Medina",
+          "referee": "Abongile Tom",
+          "goals_home": [
+            {"player": "Bongonda", "min": 16, "assist": "Masuaku"}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Moutoussamy", "min": 20, "type": "yellow"},
+            {"team": "home", "player": "E. Kayembe", "min": 36, "type": "yellow"},
+            {"team": "home", "player": "Bakambu", "min": 64, "type": "yellow"},
+            {"team": "away", "player": "Dossou", "min": 52, "type": "yellow"},
+            {"team": "away", "player": "Amoussou", "min": 72, "type": "yellow"},
+            {"team": "away", "player": "Moumini", "min": 77, "type": "yellow"}
+          ],
+          "attendance": 13073
+        },
+        {
+          "id": 19,
+          "date": "2025-12-27",
+          "time": "16:00",
+          "home": "Sénégal",
+          "score": "1-1",
+          "away": "RD Congo",
+          "city": "Tanger",
+          "venue": "Stade Ibn-Batouta",
+          "referee": "Lahlou Benbraham",
+          "goals_home": [
+            {"player": "Mané", "min": 69}
+          ],
+          "goals_away": [
+            {"player": "Bakambu", "min": 61}
+          ],
+          "cards": [
+            {"team": "home", "player": "Gueye", "min": 28, "type": "yellow"}
+          ],
+          "attendance": 41672
+        },
+        {
+          "id": 20,
+          "date": "2025-12-27",
+          "time": "13:30",
+          "home": "Bénin",
+          "score": "1-0",
+          "away": "Botswana",
+          "city": "Rabat",
+          "venue": "Stade olympique de Rabat",
+          "referee": "Shamirah Nabadda",
+          "goals_home": [
+            {"player": "Roche", "min": 28, "assist": "Mounié"}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Ouorou", "min": 85, "type": "yellow"},
+            {"team": "home", "player": "Aloko", "min": "90+4", "type": "yellow"},
+            {"team": "away", "player": "Seakanyeng", "min": 13, "type": "yellow"},
+            {"team": "away", "player": "Ditsele", "min": 44, "type": "yellow"}
+          ],
+          "attendance": 7462
+        },
+        {
+          "id": 31,
+          "date": "2025-12-30",
+          "time": "20:00",
+          "home": "Bénin",
+          "score": "0-3",
+          "away": "Sénégal",
+          "city": "Tanger",
+          "venue": "Stade Ibn-Batouta",
+          "referee": "Samuel Uwikunda",
+          "goals_home": [],
+          "goals_away": [
+            {"player": "Seck", "min": 38, "assist": "Diatta"},
+            {"player": "Diallo", "min": 62, "assist": "Mané"},
+            {"player": "Ndiaye", "min": "90+7", "penalty": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Dodo", "min": 20, "type": "yellow"},
+            {"team": "home", "player": "Tosin", "min": 24, "type": "yellow"},
+            {"team": "home", "player": "Mounié", "min": 82, "type": "yellow"},
+            {"team": "home", "player": "Moumini", "min": "90+4", "type": "yellow"},
+            {"team": "away", "player": "Camara", "min": 13, "type": "yellow"},
+            {"team": "away", "player": "Koulibaly", "min": 71, "type": "red"}
+          ],
+          "attendance": 26707
+        },
+        {
+          "id": 32,
+          "date": "2025-12-30",
+          "time": "20:00",
+          "home": "Botswana",
+          "score": "0-3",
+          "away": "RD Congo",
+          "city": "Rabat",
+          "venue": "Stade Al Medina",
+          "referee": "Ahmed Imtehaz Heerallal",
+          "goals_home": [],
+          "goals_away": [
+            {"player": "Mbuku", "min": 31, "assist": "Kakuta"},
+            {"player": "Kakuta", "min": 41, "penalty": true},
+            {"player": "Kakuta", "min": 60, "assist": "Bongonda"}
+          ],
+          "cards": [],
+          "attendance": 12569
+        }
+      ]
+    },
+    {
+      "group": "E",
+      "standings": [
+        {"rank": 1, "team": "Algérie", "pts": 9, "mp": 3, "w": 3, "d": 0, "l": 0, "gf": 7, "ga": 1, "gd": 6},
+        {"rank": 2, "team": "Burkina Faso", "pts": 6, "mp": 3, "w": 2, "d": 0, "l": 1, "gf": 4, "ga": 2, "gd": 2},
+        {"rank": 3, "team": "Soudan", "pts": 3, "mp": 3, "w": 1, "d": 0, "l": 2, "gf": 1, "ga": 5, "gd": -4},
+        {"rank": 4, "team": "Guinée équatoriale", "pts": 0, "mp": 3, "w": 0, "d": 0, "l": 3, "gf": 2, "ga": 6, "gd": -4}
+      ],
+      "matches": [
+        {
+          "id": 9,
+          "date": "2025-12-24",
+          "time": "16:00",
+          "home": "Algérie",
+          "score": "3-0",
+          "away": "Soudan",
+          "city": "Rabat",
+          "venue": "Stade Moulay Hassan",
+          "referee": "Pierre Atcho",
+          "goals_home": [
+            {"player": "Mahrez", "min": 2, "assist": "Boudaoui"},
+            {"player": "Mahrez", "min": 61, "assist": "Amoura"},
+            {"player": "Maza", "min": 85, "assist": "Bounedjah"}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "away", "player": "Alhassan", "min": 14, "type": "yellow"},
+            {"team": "away", "player": "Alhassan", "min": 39, "type": "yellow", "second_yellow": true},
+            {"team": "away", "player": "Saeed Ahmed", "min": 52, "type": "yellow"}
+          ],
+          "attendance": 16115
+        },
+        {
+          "id": 10,
+          "date": "2025-12-24",
+          "time": "13:30",
+          "home": "Burkina Faso",
+          "score": "2-1",
+          "away": "Guinée équatoriale",
+          "city": "Casablanca",
+          "venue": "Stade Mohammed-V",
+          "referee": "Mohamed Maarouf",
+          "goals_home": [
+            {"player": "Minoungou", "min": "90+5", "assist": "Ouattara"},
+            {"player": "Tapsoba", "min": "90+8"}
+          ],
+          "goals_away": [
+            {"player": "Anieboh", "min": 85, "assist": "Akapo"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Ouédraogo", "min": 32, "type": "yellow"},
+            {"team": "away", "player": "Ndong", "min": 50, "type": "red"},
+            {"team": "away", "player": "Salvador", "min": 67, "type": "yellow"}
+          ],
+          "attendance": 10267
+        },
+        {
+          "id": 21,
+          "date": "2025-12-28",
+          "time": "18:30",
+          "home": "Algérie",
+          "score": "1-0",
+          "away": "Burkina Faso",
+          "city": "Rabat",
+          "venue": "Stade Moulay Hassan",
+          "referee": "Daniel Nii Laryea",
+          "goals_home": [
+            {"player": "Mahrez", "min": 23, "penalty": true}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Bennacer", "min": 27, "type": "yellow"},
+            {"team": "home", "player": "Amoura", "min": 73, "type": "yellow"},
+            {"team": "away", "player": "Sangaré", "min": 10, "type": "yellow"},
+            {"team": "away", "player": "P. Kaboré", "min": 16, "type": "yellow"},
+            {"team": "away", "player": "Tapsoba", "min": 89, "type": "yellow"}
+          ],
+          "attendance": 18522
+        },
+        {
+          "id": 22,
+          "date": "2025-12-28",
+          "time": "16:00",
+          "home": "Guinée équatoriale",
+          "score": "0-1",
+          "away": "Soudan",
+          "city": "Casablanca",
+          "venue": "Stade Mohammed-V",
+          "referee": "Messie Nkounkou",
+          "goals_home": [],
+          "goals_away": [
+            {"player": "Coco", "min": 74, "csc": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Machín", "min": "45+3", "type": "yellow"},
+            {"team": "home", "player": "Akapo", "min": 87, "type": "yellow"},
+            {"team": "away", "player": "Khidir", "min": 16, "type": "yellow"},
+            {"team": "away", "player": "Barglan", "min": 41, "type": "yellow"},
+            {"team": "away", "player": "Elneel", "min": 72, "type": "yellow"}
+          ],
+          "attendance": 8671
+        },
+        {
+          "id": 33,
+          "date": "2025-12-31",
+          "time": "17:00",
+          "home": "Guinée équatoriale",
+          "score": "1-3",
+          "away": "Algérie",
+          "city": "Rabat",
+          "venue": "Stade Moulay Hassan",
+          "referee": "Pacifique Ndabihawenimana",
+          "goals_home": [
+            {"player": "Emilio Nsue", "min": 50, "assist": "Balboa"}
+          ],
+          "goals_away": [
+            {"player": "Belaïd", "min": 19, "assist": "Hadj Moussa"},
+            {"player": "Chaïbi", "min": 25, "assist": "Maza"},
+            {"player": "Maza", "min": 32, "assist": "Hadj Moussa"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Salvador", "min": 54, "type": "yellow"},
+            {"team": "home", "player": "Ganet", "min": 83, "type": "yellow"},
+            {"team": "home", "player": "Akogo", "min": 83, "type": "yellow"},
+            {"team": "home", "player": "Anieboh", "min": 89, "type": "yellow"},
+            {"team": "away", "player": "Hadj Moussa", "min": 87, "type": "yellow"}
+          ],
+          "attendance": 15187
+        },
+        {
+          "id": 34,
+          "date": "2025-12-31",
+          "time": "17:00",
+          "home": "Soudan",
+          "score": "0-2",
+          "away": "Burkina Faso",
+          "city": "Casablanca",
+          "venue": "Stade Mohammed-V",
+          "referee": "Amin Mohamed Omar",
+          "goals_home": [],
+          "goals_away": [
+            {"player": "L. Traoré", "min": 16, "assist": "Aziz Ki"},
+            {"player": "Kouassi", "min": 85, "assist": "Ouattara"}
+          ],
+          "cards": [
+            {"team": "away", "player": "Badolo", "min": 35, "type": "yellow"},
+            {"team": "away", "player": "Minoungou", "min": 88, "type": "yellow"}
+          ],
+          "attendance": 10084
+        }
+      ]
+    },
+    {
+      "group": "F",
+      "standings": [
+        {"rank": 1, "team": "Côte d'Ivoire", "pts": 7, "mp": 3, "w": 2, "d": 1, "l": 0, "gf": 5, "ga": 3, "gd": 2},
+        {"rank": 2, "team": "Cameroun", "pts": 7, "mp": 3, "w": 2, "d": 1, "l": 0, "gf": 4, "ga": 2, "gd": 2},
+        {"rank": 3, "team": "Mozambique", "pts": 3, "mp": 3, "w": 1, "d": 0, "l": 2, "gf": 4, "ga": 5, "gd": -1},
+        {"rank": 4, "team": "Gabon", "pts": 0, "mp": 3, "w": 0, "d": 0, "l": 3, "gf": 4, "ga": 7, "gd": -3}
+      ],
+      "matches": [
+        {
+          "id": 11,
+          "date": "2025-12-24",
+          "time": "18:30",
+          "home": "Côte d'Ivoire",
+          "score": "1-0",
+          "away": "Mozambique",
+          "city": "Marrakech",
+          "venue": "Stade de Marrakech",
+          "referee": "Samuel Uwikunda",
+          "goals_home": [
+            {"player": "Amad", "min": 49, "assist": "Kessié"}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Diomandé", "min": 80, "type": "yellow"},
+            {"team": "away", "player": "Witi", "min": 35, "type": "yellow"},
+            {"team": "away", "player": "Mandava", "min": 55, "type": "yellow"}
+          ],
+          "attendance": 13041
+        },
+        {
+          "id": 12,
+          "date": "2025-12-24",
+          "time": "21:00",
+          "home": "Cameroun",
+          "score": "1-0",
+          "away": "Gabon",
+          "city": "Agadir",
+          "venue": "Stade Adrar",
+          "referee": "Amin Mohamed Omar",
+          "goals_home": [
+            {"player": "Etta Eyong", "min": 6, "assist": "Mbeumo"}
+          ],
+          "goals_away": [],
+          "cards": [
+            {"team": "home", "player": "Mbeumo", "min": 79, "type": "yellow"},
+            {"team": "home", "player": "Tchamadeu", "min": 87, "type": "yellow"},
+            {"team": "away", "player": "Ndong", "min": 22, "type": "yellow"}
+          ],
+          "attendance": 35200
+        },
+        {
+          "id": 23,
+          "date": "2025-12-28",
+          "time": "21:00",
+          "home": "Côte d'Ivoire",
+          "score": "1-1",
+          "away": "Cameroun",
+          "city": "Marrakech",
+          "venue": "Stade de Marrakech",
+          "referee": "Mustapha Ghorbal",
+          "goals_home": [
+            {"player": "Amad", "min": 51, "assist": "G. Konan"}
+          ],
+          "goals_away": [
+            {"player": "Konan", "min": 56, "csc": true}
+          ],
+          "cards": [
+            {"team": "home", "player": "Amad", "min": 38, "type": "yellow"},
+            {"team": "home", "player": "Inao Oulaï", "min": 80, "type": "yellow"},
+            {"team": "away", "player": "Baleba", "min": 15, "type": "yellow"},
+            {"team": "away", "player": "Tchamadeu", "min": 75, "type": "yellow"}
+          ],
+          "attendance": 35165
+        },
+        {
+          "id": 24,
+          "date": "2025-12-28",
+          "time": "13:30",
+          "home": "Gabon",
+          "score": "2-3",
+          "away": "Mozambique",
+          "city": "Agadir",
+          "venue": "Stade Adrar",
+          "referee": "Mehrez Melki",
+          "goals_home": [
+            {"player": "Aubameyang", "min": "45+5"},
+            {"player": "Moucketou-Moussounda", "min": 76}
+          ],
+          "goals_away": [
+            {"player": "Bangal", "min": 37, "assist": "Catamo"},
+            {"player": "Catamo", "min": 42, "penalty": true},
+            {"player": "Calila", "min": 52, "assist": "Witi"}
+          ],
+          "cards": [
+            {"team": "home", "player": "E. Manga", "min": 39, "type": "yellow"},
+            {"team": "home", "player": "Poko", "min": 44, "type": "yellow"},
+            {"team": "away", "player": "Amade", "min": 34, "type": "yellow"}
+          ],
+          "attendance": 9796
+        },
+        {
+          "id": 35,
+          "date": "2025-12-31",
+          "time": "20:00",
+          "home": "Gabon",
+          "score": "2-3",
+          "away": "Côte d'Ivoire",
+          "city": "Marrakech",
+          "venue": "Stade de Marrakech",
+          "referee": "Omar Abdulkadir Artan",
+          "goals_home": [
+            {"player": "Kanga", "min": 11},
+            {"player": "Bouanga", "min": 21}
+          ],
+          "goals_away": [
+            {"player": "Krasso", "min": 44, "assist": "Zaha"},
+            {"player": "Guessand", "min": 84, "assist": "Operi"},
+            {"player": "Touré", "min": "90+1", "assist": "Operi"}
+          ],
+          "cards": [
+            {"team": "home", "player": "Ndong", "min": 16, "type": "yellow"},
+            {"team": "away", "player": "Zohouri", "min": "45+2", "type": "yellow"},
+            {"team": "away", "player": "Diakité", "min": 54, "type": "yellow"}
+          ],
+          "attendance": 20838
+        },
+        {
+          "id": 36,
+          "date": "2025-12-31",
+          "time": "20:00",
+          "home": "Mozambique",
+          "score": "1-2",
+          "away": "Cameroun",
+          "city": "Agadir",
+          "venue": "Stade Adrar",
+          "referee": "Jalal Jayed",
+          "goals_home": [
+            {"player": "Catamo", "min": 23, "assist": "Nanani"}
+          ],
+          "goals_away": [
+            {"player": "Nené", "min": 28, "csc": true},
+            {"player": "Kofane", "min": 55}
+          ],
+          "cards": [
+            {"team": "away", "player": "Wooh", "min": 58, "type": "yellow"},
+            {"team": "away", "player": "Nyamsi", "min": 72, "type": "yellow"},
+            {"team": "away", "player": "Etta Eyong", "min": 81, "type": "yellow"}
+          ],
+          "attendance": 13093
+        }
+      ]
+    }
+  ],
+  "best_thirds": [
+    {"rank": 1, "team": "Mozambique", "group": "F", "pts": 3, "gf": 4, "ga": 5, "gd": -1},
+    {"rank": 2, "team": "Bénin", "group": "D", "pts": 3, "gf": 1, "ga": 4, "gd": -3},
+    {"rank": 3, "team": "Soudan", "group": "E", "pts": 3, "gf": 1, "ga": 5, "gd": -4},
+    {"rank": 4, "team": "Tanzanie", "group": "C", "pts": 2, "gf": 3, "ga": 4, "gd": -1},
+    {"rank": 5, "team": "Angola", "group": "B", "pts": 2, "gf": 2, "ga": 3, "gd": -1},
+    {"rank": 6, "team": "Comores", "group": "A", "pts": 2, "gf": 0, "ga": 2, "gd": -2}
+  ],
+  "knockout_stage": {
+    "round_of_16": [
+      {
+        "id": 37,
+        "date": "2026-01-03",
+        "time": "17:00",
+        "home": "Sénégal",
+        "score": "3-1",
+        "away": "Soudan",
+        "city": "Tanger",
+        "venue": "Stade Ibn-Batouta",
+        "referee": "Dahane Beida",
+        "goals_home": [
+          {"player": "Gueye", "min": 29, "assist": "Mané"},
+          {"player": "Gueye", "min": "45+3", "assist": "Jackson"},
+          {"player": "Mbaye", "min": 77, "assist": "Mané"}
+        ],
+        "goals_away": [
+          {"player": "Abdallah", "min": 6, "assist": "Khidir"}
+        ],
+        "cards": [
+          {"team": "home", "player": "Jakobs", "min": 13, "type": "yellow"},
+          {"team": "home", "player": "Jackson", "min": 50, "type": "yellow"},
+          {"team": "away", "player": "Barglan", "min": 70, "type": "yellow"},
+          {"team": "away", "player": "Alhassan", "min": 85, "type": "yellow"}
+        ],
+        "attendance": 30045
+      },
+      {
+        "id": 38,
+        "date": "2026-01-03",
+        "time": "20:00",
+        "home": "Mali",
+        "score": "1-1 (3-2 tab) ap",
+        "away": "Tunisie",
+        "city": "Casablanca",
+        "venue": "Stade Mohammed-V",
+        "referee": "Abongile Tom",
+        "goals_home": [
+          {"player": "Sinayoko", "min": "90+6", "penalty": true}
+        ],
+        "goals_away": [
+          {"player": "Chaouat", "min": 88, "assist": "Saad"}
+        ],
+        "cards": [
+          {"team": "home", "player": "Doumbia", "min": 4, "type": "yellow"},
+          {"team": "home", "player": "Bissouma", "min": 17, "type": "yellow"},
+          {"team": "home", "player": "Coulibaly", "min": 26, "type": "red"},
+          {"team": "home", "player": "Dorgeles", "min": 103, "type": "yellow"},
+          {"team": "home", "player": "Sissoko", "min": 118, "type": "yellow"},
+          {"team": "away", "player": "Bronn", "min": 7, "type": "yellow"},
+          {"team": "away", "player": "Belhadj", "min": 23, "type": "yellow"},
+          {"team": "away", "player": "Mejbri", "min": 60, "type": "yellow"},
+          {"team": "away", "player": "Chaouat", "min": 85, "type": "yellow"},
+          {"team": "away", "player": "Ben Romdhane", "min": "90+2", "type": "yellow"},
+          {"team": "away", "player": "Meriah", "min": 109, "type": "yellow"}
+        ],
+        "attendance": 41982
+      },
+      {
+        "id": 39,
+        "date": "2026-01-04",
+        "time": "17:00",
+        "home": "Maroc",
+        "score": "1-0",
+        "away": "Tanzanie",
+        "city": "Rabat",
+        "venue": "Stade Prince Moulay Abdellah",
+        "referee": "Boubou Traoré",
+        "goals_home": [
+          {"player": "Brahim", "min": 64, "assist": "Hakimi"}
+        ],
+        "goals_away": [],
+        "cards": [
+          {"team": "home", "player": "Saibari", "min": 69, "type": "yellow"},
+          {"team": "away", "player": "Hamad", "min": 13, "type": "yellow"},
+          {"team": "away", "player": "Salum", "min": "45+3", "type": "yellow"},
+          {"team": "away", "player": "Samatta", "min": 67, "type": "yellow"},
+          {"team": "away", "player": "Alphonce", "min": 78, "type": "yellow"},
+          {"team": "away", "player": "Job", "min": 90, "type": "yellow"}
+        ],
+        "attendance": 63894
+      },
+      {
+        "id": 40,
+        "date": "2026-01-04",
+        "time": "20:00",
+        "home": "Afrique du Sud",
+        "score": "1-2",
+        "away": "Cameroun",
+        "city": "Rabat",
+        "venue": "Stade Al Medina",
+        "referee": "Peter Waweru Kamaku",
+        "goals_home": [
+          {"player": "Makgopa", "min": 88, "assist": "Modiba"}
+        ],
+        "goals_away": [
+          {"player": "Tchamadeu", "min": 34, "assist": "Kotto Jr"},
+          {"player": "Kofane", "min": 47, "assist": "Nagida"}
+        ],
+        "cards": [
+          {"team": "home", "player": "Ngezana", "min": 32, "type": "yellow"},
+          {"team": "home", "player": "Sibisi", "min": 59, "type": "yellow"},
+          {"team": "home", "player": "Modiba", "min": 65, "type": "yellow"},
+          {"team": "home", "player": "Mokoena", "min": 72, "type": "yellow"},
+          {"team": "home", "player": "Foster", "min": 83, "type": "yellow"},
+          {"team": "away", "player": "Tolo", "min": 2, "type": "yellow"},
+          {"team": "away", "player": "Baleba", "min": 87, "type": "yellow"}
+        ],
+        "attendance": 14127
+      },
+      {
+        "id": 41,
+        "date": "2026-01-05",
+        "time": "17:00",
+        "home": "Égypte",
+        "score": "3-1 ap",
+        "away": "Bénin",
+        "city": "Agadir",
+        "venue": "Stade Adrar",
+        "referee": "Pierre Ghislain Atcho",
+        "goals_home": [
+          {"player": "Attia", "min": 69, "assist": "Hany"},
+          {"player": "Yasser", "min": 97, "assist": "Attia"},
+          {"player": "Salah", "min": "120+4", "assist": "Zizo"}
+        ],
+        "goals_away": [
+          {"player": "Dossou", "min": 83}
+        ],
+        "cards": [
+          {"team": "home", "player": "Rabia", "min": 13, "type": "yellow"},
+          {"team": "home", "player": "Attia", "min": 29, "type": "yellow"},
+          {"team": "home", "player": "Fathi", "min": 79, "type": "yellow"},
+          {"team": "home", "player": "A. Fetouh", "min": 106, "type": "yellow"},
+          {"team": "away", "player": "Olaitan", "min": 27, "type": "yellow"},
+          {"team": "away", "player": "Tijani", "min": 101, "type": "yellow"},
+          {"team": "away", "player": "Attidjikou", "min": 108, "type": "yellow"},
+          {"team": "away", "player": "Ahlinvi", "min": 118, "type": "yellow"}
+        ],
+        "attendance": 20191
+      },
+      {
+        "id": 42,
+        "date": "2026-01-05",
+        "time": "20:00",
+        "home": "Nigeria",
+        "score": "4-0",
+        "away": "Mozambique",
+        "city": "Fès",
+        "venue": "Complexe sportif de Fès",
+        "referee": "Abdou Abdel Mefire",
+        "goals_home": [
+          {"player": "Lookman", "min": 20, "assist": "Akor"},
+          {"player": "Osimhen", "min": 25, "assist": "Akor"},
+          {"player": "Osimhen", "min": 47, "assist": "Lookman"},
+          {"player": "Akor", "min": 75, "assist": "Lookman"}
+        ],
+        "goals_away": [],
+        "cards": [
+          {"team": "home", "player": "Ndidi", "min": 38, "type": "yellow"},
+          {"team": "home", "player": "Onyeka", "min": "45+3", "type": "yellow"},
+          {"team": "home", "player": "Bassey", "min": "90+3", "type": "yellow"},
+          {"team": "away", "player": "Bangal", "min": 62, "type": "yellow"}
+        ],
+        "attendance": 14593
+      },
+      {
+        "id": 43,
+        "date": "2026-01-06",
+        "time": "17:00",
+        "home": "Algérie",
+        "score": "1-0 ap",
+        "away": "RD Congo",
+        "city": "Rabat",
+        "venue": "Stade Moulay Hassan",
+        "referee": "Mohamed Maarouf Eid Mansour",
+        "goals_home": [
+          {"player": "Boulbina", "min": 119, "assist": "Zerrouki"}
+        ],
+        "goals_away": [],
+        "cards": [
+          {"team": "home", "player": "Belghali", "min": 94, "type": "yellow"},
+          {"team": "home", "player": "Hadj Moussa", "min": 99, "type": "yellow"},
+          {"team": "home", "player": "Bounedjah", "min": 122, "type": "yellow"},
+          {"team": "away", "player": "Mbemba", "min": 101, "type": "yellow"},
+          {"team": "away", "player": "Kayembe", "min": 105, "type": "yellow"}
+        ],
+        "attendance": 18837
+      },
+      {
+        "id": 44,
+        "date": "2026-01-06",
+        "time": "20:00",
+        "home": "Côte d'Ivoire",
+        "score": "3-0",
+        "away": "Burkina Faso",
+        "city": "Marrakech",
+        "venue": "Stade de Marrakech",
+        "referee": "Mahmood Ali Mahmood Ismail",
+        "goals_home": [
+          {"player": "Amad", "min": 20},
+          {"player": "Diomandé", "min": 32, "assist": "Amad"},
+          {"player": "Touré", "min": 87}
+        ],
+        "goals_away": [],
+        "cards": [
+          {"team": "home", "player": "Inao Oulaï", "min": 63, "type": "yellow"},
+          {"team": "home", "player": "Sangaré", "min": 66, "type": "yellow"},
+          {"team": "away", "player": "Lagano", "min": 5, "type": "yellow"}
+        ],
+        "attendance": 24019
+      }
+    ]
+  },
+  "quarter_finals": [
+    {
+      "id": 45,
+      "date": "2026-01-09",
+      "time": "17:00",
+      "home": "Mali",
+      "score": "0-1",
+      "away": "Sénégal",
+      "city": "Tanger",
+      "venue": "Stade Ibn-Batouta",
+      "referee": "Abongile Tom",
+      "goals_home": [],
+      "goals_away": [
+        {"player": "Ndiaye", "min": 27}
+      ],
+      "cards": [
+        {"team": "home", "player": "Bissouma", "min": 23, "type": "yellow"},
+        {"team": "home", "player": "Bissouma", "min": "45+3", "type": "yellow", "second_yellow": true},
+        {"team": "home", "player": "Traoré", "min": 90, "type": "yellow"},
+        {"team": "away", "player": "Gueye", "min": 29, "type": "yellow"},
+        {"team": "away", "player": "Diarra", "min": 56, "type": "yellow"},
+        {"team": "away", "player": "Diallo", "min": 61, "type": "yellow"},
+        {"team": "away", "player": "Mbaye", "min": 83, "type": "yellow"},
+        {"team": "away", "player": "Koulibaly", "min": "90+3", "type": "yellow"}
+      ],
+      "attendance": 32285
+    },
+    {
+      "id": 46,
+      "date": "2026-01-09",
+      "time": "20:00",
+      "home": "Cameroun",
+      "score": "0-2",
+      "away": "Maroc",
+      "city": "Rabat",
+      "venue": "Stade Prince Moulay Abdellah",
+      "referee": "Dahane Beida",
+      "goals_home": [],
+      "goals_away": [
+        {"player": "Brahim", "min": 26, "assist": "El Kaabi"},
+        {"player": "Saibari", "min": 74, "assist": "Aguerd"}
+      ],
+      "cards": [],
+      "attendance": 64178
+    },
+    {
+      "id": 47,
+      "date": "2026-01-10",
+      "time": "17:00",
+      "home": "Algérie",
+      "score": "0-2",
+      "away": "Nigeria",
+      "city": "Marrakech",
+      "venue": "Stade de Marrakech",
+      "referee": "Issa Sy",
+      "goals_home": [],
+      "goals_away": [
+        {"player": "Osimhen", "min": 47, "assist": "Bruno"},
+        {"player": "Akor", "min": 57, "assist": "Osimhen"}
+      ],
+      "cards": [
+        {"team": "home", "player": "Zerrouki", "min": 15, "type": "yellow"},
+        {"team": "home", "player": "Amoura", "min": 28, "type": "yellow"},
+        {"team": "home", "player": "Aït-Nouri", "min": 62, "type": "yellow"},
+        {"team": "home", "player": "Hadj Moussa", "min": 68, "type": "yellow"},
+        {"team": "home", "player": "Boudaoui", "min": 75, "type": "yellow"},
+        {"team": "away", "player": "Ndidi", "min": 67, "type": "yellow"},
+        {"team": "away", "player": "Nwabali", "min": 85, "type": "yellow"},
+        {"team": "away", "player": "Simon", "min": "90+9", "type": "yellow"}
+      ],
+      "attendance": 32452
+    },
+    {
+      "id": 48,
+      "date": "2026-01-10",
+      "time": "20:00",
+      "home": "Égypte",
+      "score": "3-2",
+      "away": "Côte d'Ivoire",
+      "city": "Agadir",
+      "venue": "Stade Adrar",
+      "referee": "Mustapha Ghorbal",
+      "goals_home": [
+        {"player": "Marmoush", "min": 4},
+        {"player": "Rabia", "min": 32},
+        {"player": "Salah", "min": 52}
+      ],
+      "goals_away": [
+        {"player": "Fatouh", "min": 40, "csc": true},
+        {"player": "Doué", "min": 73}
+      ],
+      "cards": [
+        {"team": "home", "player": "Hossam", "min": 69, "type": "yellow"},
+        {"team": "home", "player": "El Shenawy", "min": "90+4", "type": "yellow"}
+      ],
+      "attendance": 31213
+    }
+  ],
+  "semi_finals": [
+    {
+      "id": 49,
+      "date": "2026-01-14",
+      "time": "18:00",
+      "home": "Sénégal",
+      "score": "1-0",
+      "away": "Égypte",
+      "city": "Tanger",
+      "venue": "Stade Ibn-Batouta",
+      "referee": "Pierre Ghislain Atcho",
+      "goals_home": [
+        {"player": "Mané", "min": 78}
+      ],
+      "goals_away": [],
+      "cards": [
+        {"team": "home", "player": "Koulibaly", "min": 17, "type": "yellow"},
+        {"team": "home", "player": "Diarra", "min": 41, "type": "yellow"},
+        {"team": "away", "player": "Abdelmaguid", "min": 6, "type": "yellow"}
+      ],
+      "attendance": 52079
+    },
+    {
+      "id": 50,
+      "date": "2026-01-14",
+      "time": "21:00",
+      "home": "Nigeria",
+      "score": "0-0 (2-4 tab) ap",
+      "away": "Maroc",
+      "city": "Rabat",
+      "venue": "Stade Prince Moulay Abdellah",
+      "referee": "Daniel Nii Ayi Laryea",
+      "goals_home": [],
+      "goals_away": [],
+      "cards": [],
+      "attendance": 65458
+    }
+  ],
+  "third_place_match": {
+    "id": 51,
+    "date": "2026-01-17",
+    "time": "17:00",
+    "home": "Égypte",
+    "score": "0-0 (2-4 tab)",
+    "away": "Nigeria",
+    "city": "Casablanca",
+    "venue": "Stade Mohammed-V",
+    "referee": "Jalal Jayed",
+    "goals_home": [],
+    "goals_away": [],
+    "cards": [],
+    "attendance": 38113
+  },
+  "final": {
+    "id": 52,
+    "date": "2026-01-18",
+    "time": "20:00",
+    "home": "Sénégal",
+    "score": "1-0 ap",
+    "away": "Maroc",
+    "city": "Rabat",
+    "venue": "Stade Prince Moulay Abdellah",
+    "referee": "Jean-Jacques Ndala",
+    "goals_home": [
+      {"player": "Pape Gueye", "min": 94, "assist": "Idrissa"}
+    ],
+    "goals_away": [],
+    "cards": [
+      {"team": "home", "player": "Camara", "min": 24, "type": "yellow"},
+      {"team": "home", "player": "Sarr", "min": "90+9", "type": "yellow"},
+      {"team": "home", "player": "Diouf", "min": "90+10", "type": "yellow"},
+      {"team": "home", "player": "Mendy", "min": "90+21", "type": "yellow"},
+      {"team": "home", "player": "Mamadou", "min": 113, "type": "yellow"},
+      {"team": "away", "player": "Salah-Eddine", "min": "90+21", "type": "yellow"},
+      {"team": "away", "player": "En-Nesyri", "min": 112, "type": "yellow"}
+    ],
+    "attendance": 66526
+  }
+},
+  "stats": {
+    "top_scorers": [
+      {"player": "Brahim Díaz", "team": "Maroc", "goals": 5},
+      {"player": "Mohamed Salah", "team": "Égypte", "goals": 4},
+      {"player": "Victor Osimhen", "team": "Nigeria", "goals": 4},
+      {"player": "Riyad Mahrez", "team": "Algérie", "goals": 3},
+      {"player": "Amad Diallo", "team": "Côte d'Ivoire", "goals": 3},
+      {"player": "Ayoub El Kaabi", "team": "Maroc", "goals": 3},
+      {"player": "Lassine Sinayoko", "team": "Mali", "goals": 3},
+      {"player": "Ademola Lookman", "team": "Nigeria", "goals": 3},
+      {"player": "Pape Gueye", "team": "Sénégal", "goals": 3},
+      {"player": "Ibrahim Maza", "team": "Algérie", "goals": 2},
+      {"player": "Christian Kofane", "team": "Cameroun", "goals": 2},
+      {"player": "Gaël Kakuta", "team": "RD Congo", "goals": 2},
+      {"player": "Bazoumana Touré", "team": "Côte d'Ivoire", "goals": 2},
+      {"player": "Omar Marmoush", "team": "Égypte", "goals": 2},
+      {"player": "Geny Catamo", "team": "Mozambique", "goals": 2},
+      {"player": "Akor Adams", "team": "Nigeria", "goals": 2},
+      {"player": "Oswin Appollis", "team": "Afrique du Sud", "goals": 2},
+      {"player": "Lyle Foster", "team": "Afrique du Sud", "goals": 2},
+      {"player": "Raphael Onyedika", "team": "Nigeria", "goals": 2},
+      {"player": "Cherif Ndiaye", "team": "Sénégal", "goals": 2},
+      {"player": "Nicolas Jackson", "team": "Sénégal", "goals": 2},
+      {"player": "Sadio Mané", "team": "Sénégal", "goals": 2},
+      {"player": "Elias Achouri", "team": "Tunisie", "goals": 2},
+      {"player": "Zineddine Belaïd", "team": "Algérie", "goals": 1},
+      {"player": "Adil Boulbina", "team": "Algérie", "goals": 1},
+      {"player": "Farès Chaïbi", "team": "Algérie", "goals": 1},
+      {"player": "Gelson Dala", "team": "Angola", "goals": 1},
+      {"player": "Show", "team": "Angola", "goals": 1},
+      {"player": "Yohan Roche", "team": "Bénin", "goals": 1},
+      {"player": "Jodel Dossou", "team": "Bénin", "goals": 1},
+      {"player": "Georgi Minoungou", "team": "Burkina Faso", "goals": 1},
+      {"player": "Edmond Tapsoba", "team": "Burkina Faso", "goals": 1},
+      {"player": "Lassina Traoré", "team": "Burkina Faso", "goals": 1},
+      {"player": "Arsène Kouassi", "team": "Côte d'Ivoire", "goals": 1},
+      {"player": "Jean-Philippe Krasso", "team": "Côte d'Ivoire", "goals": 1},
+      {"player": "Evann Guessand", "team": "Côte d'Ivoire", "goals": 1},
+      {"player": "Yan Diomandé", "team": "Côte d'Ivoire", "goals": 1},
+      {"player": "Guela Doué", "team": "Côte d'Ivoire", "goals": 1},
+      {"player": "Junior Tchamadeu", "team": "Cameroun", "goals": 1},
+      {"player": "Karl Etta Eyong", "team": "Cameroun", "goals": 1},
+      {"player": "Cédric Bakambu", "team": "RD Congo", "goals": 1},
+      {"player": "Theo Bongonda", "team": "RD Congo", "goals": 1},
+      {"player": "Nathanaël Mbuku", "team": "RD Congo", "goals": 1},
+      {"player": "Marwan Attia", "team": "Égypte", "goals": 1},
+      {"player": "Yasser Ibrahim", "team": "Égypte", "goals": 1},
+      {"player": "Rami Rabia", "team": "Égypte", "goals": 1},
+      {"player": "Pierre-Emerick Aubameyang", "team": "Gabon", "goals": 1},
+      {"player": "Alex Moucketou-Moussounda", "team": "Gabon", "goals": 1},
+      {"player": "Marvin Anieboh", "team": "Guinée équatoriale", "goals": 1},
+      {"player": "Emilio Nsue", "team": "Guinée équatoriale", "goals": 1},
+      {"player": "Ismael Saibari", "team": "Maroc", "goals": 1},
+      {"player": "Faisal Bangal", "team": "Mozambique", "goals": 1},
+      {"player": "Diogo Calila", "team": "Mozambique", "goals": 1},
+      {"player": "Paul Onuachu", "team": "Nigeria", "goals": 1},
+      {"player": "Semi Ajayi", "team": "Nigeria", "goals": 1},
+      {"player": "Wilfred Ndidi", "team": "Nigeria", "goals": 1},
+      {"player": "Evidence Makgopa", "team": "Afrique du Sud", "goals": 1},
+      {"player": "Tshepang Moremi", "team": "Afrique du Sud", "goals": 1},
+      {"player": "Abdoulaye Seck", "team": "Sénégal", "goals": 1},
+      {"player": "Habib Diallo", "team": "Sénégal", "goals": 1},
+      {"player": "Ibrahim Mbaye", "team": "Sénégal", "goals": 1},
+      {"player": "Iliman Ndiaye", "team": "Sénégal", "goals": 1},
+      {"player": "Aamir Abdallah", "team": "Soudan", "goals": 1},
+      {"player": "Charles M'Mombwa", "team": "Tanzanie", "goals": 1},
+      {"player": "Simon Msuva", "team": "Tanzanie", "goals": 1},
+      {"player": "Feisal Salum", "team": "Tanzanie", "goals": 1},
+      {"player": "Ellyes Skhiri", "team": "Tunisie", "goals": 1},
+      {"player": "Ali Abdi", "team": "Tunisie", "goals": 1},
+      {"player": "Ismaël Gharbi", "team": "Tunisie", "goals": 1},
+      {"player": "Montassar Talbi", "team": "Tunisie", "goals": 1},
+      {"player": "Firas Chaouat", "team": "Tunisie", "goals": 1},
+      {"player": "Uche Ikpeazu", "team": "Ouganda", "goals": 1},
+      {"player": "Denis Omedi", "team": "Ouganda", "goals": 1},
+      {"player": "Rogers Mato", "team": "Ouganda", "goals": 1},
+      {"player": "Patson Daka", "team": "Zambie", "goals": 1},
+      {"player": "Prince Dube", "team": "Zimbabwe", "goals": 1},
+      {"player": "Tawanda Maswanhise", "team": "Zimbabwe", "goals": 1},
+      {"player": "Knowledge Musona", "team": "Zimbabwe", "goals": 1}
+    ],
+    "own_goals": [
+      {"player": "Ghislain Konan", "team": "Côte d'Ivoire", "match": "contre le Cameroun", "goals": 1},
+      {"player": "Ahmed Fatouh", "team": "Égypte", "match": "contre la Côte d'Ivoire", "goals": 1},
+      {"player": "Saúl Coco", "team": "Guinée équatoriale", "match": "contre le Soudan", "goals": 1},
+      {"player": "Nené", "team": "Mozambique", "match": "contre le Cameroun", "goals": 1},
+      {"player": "Aubrey Modiba", "team": "Afrique du Sud", "match": "contre le Zimbabwe", "goals": 1}
+    ],
+    "top_assists": [
+      {"player": "Ademola Lookman", "team": "Nigeria", "assists": 4},
+      {"player": "Sadio Mané", "team": "Sénégal", "assists": 3},
+      {"player": "Anis Hadj Moussa", "team": "Algérie", "assists": 2},
+      {"player": "Dango Ouattara", "team": "Burkina Faso", "assists": 2},
+      {"player": "Christopher Operi", "team": "Côte d'Ivoire", "assists": 2},
+      {"player": "Akor Adams", "team": "Nigeria", "assists": 2},
+      {"player": "Alex Iwobi", "team": "Nigeria", "assists": 2},
+      {"player": "Samuel Chukwueze", "team": "Nigeria", "assists": 2},
+      {"player": "Lyle Foster", "team": "Afrique du Sud", "assists": 2},
+      {"player": "Hannibal Mejbri", "team": "Tunisie", "assists": 2},
+      {"player": "Ayoub El Kaabi", "team": "Maroc", "assists": 2},
+      {"player": "Azzedine Ounahi", "team": "Maroc", "assists": 2},
+      {"player": "Novatus Miroshi", "team": "Tanzanie", "assists": 2},
+      {"player": "Mohammed Amoura", "team": "Algérie", "assists": 1},
+      {"player": "Hicham Boudaoui", "team": "Algérie", "assists": 1},
+      {"player": "Baghdad Bounedjah", "team": "Algérie", "assists": 1},
+      {"player": "Ibrahim Maza", "team": "Algérie", "assists": 1},
+      {"player": "Ramiz Zerrouki", "team": "Algérie", "assists": 1},
+      {"player": "Fredy", "team": "Angola", "assists": 1},
+      {"player": "Show", "team": "Angola", "assists": 1},
+      {"player": "Steve Mounié", "team": "Bénin", "assists": 1},
+      {"player": "Stéphane Aziz Ki", "team": "Burkina Faso", "assists": 1},
+      {"player": "Bryan Mbeumo", "team": "Cameroun", "assists": 1},
+      {"player": "Mahamadou Nagida", "team": "Cameroun", "assists": 1},
+      {"player": "Theo Bongonda", "team": "RD Congo", "assists": 1},
+      {"player": "Arthur Masuaku", "team": "RD Congo", "assists": 1},
+      {"player": "Gaël Kakuta", "team": "RD Congo", "assists": 1},
+      {"player": "Amad Diallo", "team": "Côte d'Ivoire", "assists": 1},
+      {"player": "Franck Kessié", "team": "Côte d'Ivoire", "assists": 1},
+      {"player": "Ghislain Konan", "team": "Côte d'Ivoire", "assists": 1},
+      {"player": "Wilfried Zaha", "team": "Côte d'Ivoire", "assists": 1},
+      {"player": "Mohamed Hamdy", "team": "Égypte", "assists": 1},
+      {"player": "Mohamed Hany", "team": "Égypte", "assists": 1},
+      {"player": "Marwan Attia", "team": "Égypte", "assists": 1},
+      {"player": "Mostafa Mohamed", "team": "Égypte", "assists": 1},
+      {"player": "Zizo", "team": "Égypte", "assists": 1},
+      {"player": "Carlos Akapo", "team": "Guinée équatoriale", "assists": 1},
+      {"player": "Álex Balboa", "team": "Guinée équatoriale", "assists": 1},
+      {"player": "Achraf Hakimi", "team": "Maroc", "assists": 1},
+      {"player": "Noussair Mazraoui", "team": "Maroc", "assists": 1},
+      {"player": "Anass Salah-Eddine", "team": "Maroc", "assists": 1},
+      {"player": "Abdessamad Ezzalzouli", "team": "Maroc", "assists": 1},
+      {"player": "Geny Catamo", "team": "Mozambique", "assists": 1},
+      {"player": "Nanani", "team": "Mozambique", "assists": 1},
+      {"player": "Witi", "team": "Mozambique", "assists": 1},
+      {"player": "Victor Osimhen", "team": "Nigeria", "assists": 1},
+      {"player": "Fisayo Dele-Bashiru", "team": "Nigeria", "assists": 1},
+      {"player": "Ismail Jakobs", "team": "Sénégal", "assists": 1},
+      {"player": "Ismaïla Sarr", "team": "Sénégal", "assists": 1},
+      {"player": "Cheikh Sabaly", "team": "Sénégal", "assists": 1},
+      {"player": "Krépin Diatta", "team": "Sénégal", "assists": 1},
+      {"player": "Idrissa Gueye", "team": "Sénégal", "assists": 1},
+      {"player": "Nicolas Jackson", "team": "Sénégal", "assists": 1},
+      {"player": "Walieldin Khedr", "team": "Soudan", "assists": 1},
+      {"player": "Aubrey Modiba", "team": "Afrique du Sud", "assists": 1},
+      {"player": "Tshepang Moremi", "team": "Afrique du Sud", "assists": 1},
+      {"player": "Ali Abdi", "team": "Tunisie", "assists": 1},
+      {"player": "Elias Saad", "team": "Tunisie", "assists": 1},
+      {"player": "Denis Omedi", "team": "Ouganda", "assists": 1},
+      {"player": "Allan Okello", "team": "Ouganda", "assists": 1},
+      {"player": "Mathews Banda", "team": "Zambie", "assists": 1},
+      {"player": "Bill Antonio", "team": "Zimbabwe", "assists": 1},
+      {"player": "Jonah Fabisch", "team": "Zimbabwe", "assists": 1},
+      {"player": "Emmanuel Jalai", "team": "Zimbabwe", "assists": 1}
+    ],
+    "discipline": {
+      "red_cards_direct": [
+        {"player": "Basilio Ndong", "team": "Guinée équatoriale", "match": "1re journée contre Burkina Faso", "date": "2025-12-24"},
+        {"player": "Adil Alhassan", "team": "Soudan", "match": "1re journée contre Algérie", "date": "2025-12-24", "note": "deux jaunes"},
+        {"player": "Mohamed Hany", "team": "Égypte", "match": "2e journée contre Afrique du Sud", "date": "2025-12-26", "note": "deux jaunes"},
+        {"player": "Amadou Haidara", "team": "Mali", "match": "3e journée contre Comores", "date": "2025-12-29"},
+        {"player": "Kalidou Koulibaly", "team": "Sénégal", "match": "3e journée contre Bénin", "date": "2025-12-30"},
+        {"player": "Woyo Coulibaly", "team": "Mali", "match": "Huitièmes contre Tunisie", "date": "2026-01-03"},
+        {"player": "Yves Bissouma", "team": "Mali", "match": "Quarts contre Sénégal", "date": "2026-01-09", "note": "deux jaunes"}
+      ],
+      "suspensions": [
+        {"player": "Basilio Ndong", "team": "Guinée équatoriale", "suspended_for": "2e journée contre Soudan"},
+        {"player": "Adil Alhassan", "team": "Soudan", "suspended_for": "2e journée contre Guinée équatoriale"},
+        {"player": "Mohamed Hany", "team": "Égypte", "suspended_for": "3e journée contre Angola"},
+        {"player": "Aliou Dieng", "team": "Mali", "suspended_for": "3e journée contre Comores"},
+        {"player": "Junior Tchamadeu", "team": "Cameroun", "suspended_for": "3e journée contre Mozambique"},
+        {"player": "Amadou Haidara", "team": "Mali", "suspended_for": "Huitièmes contre Tunisie"},
+        {"player": "Kalidou Koulibaly", "team": "Sénégal", "suspended_for": "Huitièmes contre Soudan"},
+        {"player": "Abdoul Moumini", "team": "Bénin", "suspended_for": "Huitièmes contre Égypte"},
+        {"player": "Nene Dorgeles", "team": "Mali", "suspended_for": "Quarts contre Sénégal"},
+        {"player": "Mahamadou Doumbia", "team": "Mali", "suspended_for": "Quarts contre Sénégal"},
+        {"player": "Woyo Coulibaly", "team": "Mali", "suspended_for": "Quarts contre Sénégal"},
+        {"player": "Carlos Baleba", "team": "Cameroun", "suspended_for": "Quarts contre Maroc"},
+        {"player": "Calvin Bassey", "team": "Nigeria", "suspended_for": "Quarts contre Algérie"},
+        {"player": "Anis Hadj Moussa", "team": "Algérie", "suspended_for": "Quarts contre Nigeria"},
+        {"player": "Christ Inao Oulaï", "team": "Côte d'Ivoire", "suspended_for": "Quarts contre Égypte"},
+        {"player": "Pape Gueye", "team": "Sénégal", "suspended_for": "Demi-finales contre Égypte"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "matches": [
+    {
+      "id": 11,
+      "group_id": 6,
+      "home_team_id": 21,
+      "away_team_id": 23,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-24T18:30:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Samuel Uwikunda",
+      "goals": [
+        {
+          "id": 71,
+          "match_id": 11,
+          "team_id": 21,
+          "player_name": "Amad",
+          "minute": 49,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Kessié"
+        }
+      ],
+      "cards": [
+        {
+          "id": 116,
+          "match_id": 11,
+          "team_id": 21,
+          "player_name": "Diomandé",
+          "minute": 80,
+          "card_type": "yellow"
+        },
+        {
+          "id": 117,
+          "match_id": 11,
+          "team_id": 23,
+          "player_name": "Witi",
+          "minute": 35,
+          "card_type": "yellow"
+        },
+        {
+          "id": 118,
+          "match_id": 11,
+          "team_id": 23,
+          "player_name": "Mandava",
+          "minute": 55,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "shots": {
+          "home": 14,
+          "away": 9
+        },
+        "shots_on_target": {
+          "home": 6,
+          "away": 3
+        },
+        "corners": {
+          "home": 7,
+          "away": 4
+        },
+        "fouls": {
+          "home": 10,
+          "away": 13
+        },
+        "attendance": 13041
+      }
+    },
+    {
+      "id": 12,
+      "group_id": 6,
+      "home_team_id": 22,
+      "away_team_id": 24,
+      "home_score": 1,
+      "away_score": 0,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-24T21:00:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Amin Mohamed Omar",
+      "goals": [
+        {
+          "id": 72,
+          "match_id": 12,
+          "team_id": 22,
+          "player_name": "Etta Eyong",
+          "minute": 6,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Mbeumo"
+        }
+      ],
+      "cards": [
+        {
+          "id": 119,
+          "match_id": 12,
+          "team_id": 22,
+          "player_name": "Mbeumo",
+          "minute": 79,
+          "card_type": "yellow"
+        },
+        {
+          "id": 120,
+          "match_id": 12,
+          "team_id": 22,
+          "player_name": "Tchamadeu",
+          "minute": 87,
+          "card_type": "yellow"
+        },
+        {
+          "id": 121,
+          "match_id": 12,
+          "team_id": 24,
+          "player_name": "Ndong",
+          "minute": 22,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "shots": {
+          "home": 13,
+          "away": 10
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 3
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "fouls": {
+          "home": 9,
+          "away": 12
+        },
+        "attendance": 35200
+      }
+    },
+    {
+      "id": 23,
+      "group_id": 6,
+      "home_team_id": 21,
+      "away_team_id": 22,
+      "home_score": 1,
+      "away_score": 1,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-28T21:00:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Mustapha Ghorbal",
+      "goals": [
+        {
+          "id": 73,
+          "match_id": 23,
+          "team_id": 21,
+          "player_name": "Amad",
+          "minute": 51,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "G. Konan"
+        },
+        {
+          "id": 74,
+          "match_id": 23,
+          "team_id": 22,
+          "player_name": "Konan",
+          "minute": 56,
+          "is_penalty": false,
+          "is_own_goal": true,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 122,
+          "match_id": 23,
+          "team_id": 21,
+          "player_name": "Amad",
+          "minute": 38,
+          "card_type": "yellow"
+        },
+        {
+          "id": 123,
+          "match_id": 23,
+          "team_id": 21,
+          "player_name": "Inao Oulaï",
+          "minute": 80,
+          "card_type": "yellow"
+        },
+        {
+          "id": 124,
+          "match_id": 23,
+          "team_id": 22,
+          "player_name": "Baleba",
+          "minute": 15,
+          "card_type": "yellow"
+        },
+        {
+          "id": 125,
+          "match_id": 23,
+          "team_id": 22,
+          "player_name": "Tchamadeu",
+          "minute": 75,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "shots": {
+          "home": 12,
+          "away": 11
+        },
+        "shots_on_target": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 5
+        },
+        "fouls": {
+          "home": 11,
+          "away": 12
+        },
+        "attendance": 35165
+      }
+    },
+    {
+      "id": 24,
+      "group_id": 6,
+      "home_team_id": 24,
+      "away_team_id": 23,
+      "home_score": 2,
+      "away_score": 3,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-28T13:30:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Mehrez Melki",
+      "goals": [
+        {
+          "id": 75,
+          "match_id": 24,
+          "team_id": 24,
+          "player_name": "Aubameyang",
+          "minute": "45+5",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 76,
+          "match_id": 24,
+          "team_id": 24,
+          "player_name": "Moucketou-Moussounda",
+          "minute": 76,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 77,
+          "match_id": 24,
+          "team_id": 23,
+          "player_name": "Bangal",
+          "minute": 37,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Catamo"
+        },
+        {
+          "id": 78,
+          "match_id": 24,
+          "team_id": 23,
+          "player_name": "Catamo",
+          "minute": 42,
+          "is_penalty": true,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 79,
+          "match_id": 24,
+          "team_id": 23,
+          "player_name": "Calila",
+          "minute": 52,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Witi"
+        }
+      ],
+      "cards": [
+        {
+          "id": 126,
+          "match_id": 24,
+          "team_id": 24,
+          "player_name": "E. Manga",
+          "minute": 39,
+          "card_type": "yellow"
+        },
+        {
+          "id": 127,
+          "match_id": 24,
+          "team_id": 24,
+          "player_name": "Poko",
+          "minute": 44,
+          "card_type": "yellow"
+        },
+        {
+          "id": 128,
+          "match_id": 24,
+          "team_id": 23,
+          "player_name": "Amade",
+          "minute": 34,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 11,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 6
+        },
+        "corners": {
+          "home": 5,
+          "away": 7
+        },
+        "fouls": {
+          "home": 12,
+          "away": 10
+        },
+        "attendance": 9796
+      }
+    },
+    {
+      "id": 35,
+      "group_id": 6,
+      "home_team_id": 24,
+      "away_team_id": 21,
+      "home_score": 2,
+      "away_score": 3,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-31T20:00:00Z",
+      "stadium": "Stade de Marrakech",
+      "city": "Marrakech",
+      "referee": "Omar Abdulkadir Artan",
+      "goals": [
+        {
+          "id": 80,
+          "match_id": 35,
+          "team_id": 24,
+          "player_name": "Kanga",
+          "minute": 11,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 81,
+          "match_id": 35,
+          "team_id": 24,
+          "player_name": "Bouanga",
+          "minute": 21,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        },
+        {
+          "id": 82,
+          "match_id": 35,
+          "team_id": 21,
+          "player_name": "Krasso",
+          "minute": 44,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Zaha"
+        },
+        {
+          "id": 83,
+          "match_id": 35,
+          "team_id": 21,
+          "player_name": "Guessand",
+          "minute": 84,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Operi"
+        },
+        {
+          "id": 84,
+          "match_id": 35,
+          "team_id": 21,
+          "player_name": "Touré",
+          "minute": "90+1",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Operi"
+        }
+      ],
+      "cards": [
+        {
+          "id": 129,
+          "match_id": 35,
+          "team_id": 24,
+          "player_name": "Ndong",
+          "minute": 16,
+          "card_type": "yellow"
+        },
+        {
+          "id": 130,
+          "match_id": 35,
+          "team_id": 21,
+          "player_name": "Zohouri",
+          "minute": "45+2",
+          "card_type": "yellow"
+        },
+        {
+          "id": 131,
+          "match_id": 35,
+          "team_id": 21,
+          "player_name": "Diakité",
+          "minute": 54,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "shots": {
+          "home": 10,
+          "away": 14
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 6
+        },
+        "corners": {
+          "home": 4,
+          "away": 7
+        },
+        "fouls": {
+          "home": 12,
+          "away": 10
+        },
+        "attendance": 20838
+      }
+    },
+    {
+      "id": 36,
+      "group_id": 6,
+      "home_team_id": 23,
+      "away_team_id": 22,
+      "home_score": 1,
+      "away_score": 2,
+      "status": "completed",
+      "stage": "group",
+      "date": "2025-12-31T20:00:00Z",
+      "stadium": "Stade Adrar",
+      "city": "Agadir",
+      "referee": "Jalal Jayed",
+      "goals": [
+        {
+          "id": 85,
+          "match_id": 36,
+          "team_id": 23,
+          "player_name": "Catamo",
+          "minute": 23,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": "Nanani"
+        },
+        {
+          "id": 86,
+          "match_id": 36,
+          "team_id": 22,
+          "player_name": "Nené",
+          "minute": 28,
+          "is_penalty": false,
+          "is_own_goal": true,
+          "assist_player_name": null
+        },
+        {
+          "id": 87,
+          "match_id": 36,
+          "team_id": 22,
+          "player_name": "Kofane",
+          "minute": 55,
+          "is_penalty": false,
+          "is_own_goal": false,
+          "assist_player_name": null
+        }
+      ],
+      "cards": [
+        {
+          "id": 132,
+          "match_id": 36,
+          "team_id": 22,
+          "player_name": "Wooh",
+          "minute": 58,
+          "card_type": "yellow"
+        },
+        {
+          "id": 133,
+          "match_id": 36,
+          "team_id": 22,
+          "player_name": "Nyamsi",
+          "minute": 72,
+          "card_type": "yellow"
+        },
+        {
+          "id": 134,
+          "match_id": 36,
+          "team_id": 22,
+          "player_name": "Etta Eyong",
+          "minute": 81,
+          "card_type": "yellow"
+        }
+      ],
+      "stats": {
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "shots": {
+          "home": 11,
+          "away": 13
+        },
+        "shots_on_target": {
+          "home": 4,
+          "away": 5
+        },
+        "corners": {
+          "home": 5,
+          "away": 6
+        },
+        "fouls": {
+          "home": 10,
+          "away": 11
+        },
+        "attendance": 13093
+      }
+    }
+  ]
+}
